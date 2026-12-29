@@ -561,6 +561,43 @@ class InMemoryStore:
 _cached_store: FirestoreStore | None = None
 
 
+def _parse_service_account_json(raw: str) -> dict[str, Any]:
+    """Parse FIREBASE_SERVICE_ACCOUNT_JSON robustly without logging any secret data."""
+    import json
+
+    cleaned = raw.strip().lstrip("\ufeff")
+    candidates = [cleaned]
+    if not cleaned.startswith("{") and '"type"' in cleaned[:20]:
+        body = cleaned.strip().rstrip(",")
+        if not body.endswith("}"):
+            candidates.append("{" + body + "}")
+        else:
+            candidates.append("{" + body)
+    if cleaned.startswith('"') and cleaned.endswith('"'):
+        candidates.append(cleaned[1:-1])
+
+    last_err: Exception | None = None
+    for cand in candidates:
+        for strict in (True, False):
+            try:
+                parsed = json.loads(cand, strict=strict)
+                if isinstance(parsed, str):
+                    parsed = json.loads(parsed, strict=False)
+                if isinstance(parsed, dict):
+                    pk = parsed.get("private_key")
+                    if isinstance(pk, str) and "\\n" in pk:
+                        parsed["private_key"] = pk.replace("\\n", "\n")
+                    return parsed
+            except Exception as exc:
+                last_err = exc
+
+    meta = (
+        f"len={len(cleaned)}, starts_brace={cleaned.startswith('{')}, "
+        f"ends_brace={cleaned.endswith('}')}, has_type={'"type"' in cleaned[:40]}"
+    )
+    raise ValueError(f"Invalid FIREBASE_SERVICE_ACCOUNT_JSON ({meta}): {last_err}")
+
+
 def init_firestore_store() -> FirestoreStore:
     """Lazily initialize the pure-Python Cloud Firestore REST client."""
     global _cached_store
@@ -575,9 +612,7 @@ def init_firestore_store() -> FirestoreStore:
     raw_sa_json = settings.firebase_service_account_json.strip()
     creds_path = settings.resolved_credentials_path
     if raw_sa_json:
-        import json
-
-        info = json.loads(raw_sa_json)
+        info = _parse_service_account_json(raw_sa_json)
         credentials = service_account.Credentials.from_service_account_info(
             info,
             scopes=[FIRESTORE_SCOPE],

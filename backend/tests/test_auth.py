@@ -120,3 +120,16 @@ def test_root_health_cors_and_password_validation():
         assert short_pw.status_code == 422
     finally:
         app.dependency_overrides.clear()
+
+
+def test_parse_service_account_json_recovers_missing_braces():
+    from app.firestore_db import _parse_service_account_json
+
+    fragment = '"type": "service_account", "project_id": "demo", "private_key": "line1\\\\nline2"'
+    parsed = _parse_service_account_json(fragment)
+    assert parsed["type"] == "service_account"
+    assert parsed["project_id"] == "demo"
+    assert parsed["private_key"] == "line1\nline2"
+
+    normal = '{"type": "service_account", "project_id": "demo"}'
+    assert _parse_service_account_json(normal)["project_id"] == "demo"
