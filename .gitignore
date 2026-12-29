@@ -23,9 +23,13 @@ landing/node_modules/
 landing/dist/
 landing/.vite/
 firebase-debug.log
+.netlify/
 
 # OS / Editor
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Local Netlify folder
+.netlify
