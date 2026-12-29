@@ -18,6 +18,22 @@ export function setStoredToken(token) {
   }
 }
 
+function isHtmlPayload(contentType, text) {
+  if ((contentType || "").toLowerCase().includes("text/html")) return true;
+  const head = (text || "").trimStart().slice(0, 120).toLowerCase();
+  return head.startsWith("<!doctype") || head.startsWith("<html") || head.startsWith("<head") || head.startsWith("<style");
+}
+
+function getBackendUnreachableMessage() {
+  const isLocalHost =
+    typeof window !== "undefined" &&
+    ["localhost", "127.0.0.1"].includes(window.location.hostname);
+  if (!API_BASE && !isLocalHost) {
+    return "The backend API is not connected on this live site yet. Deploy the FastAPI backend (Render/Railway/Cloud Run), set VITE_API_BASE_URL in Netlify Environment Variables, and redeploy.";
+  }
+  return "Cannot reach the VidyaGuide backend API on http://127.0.0.1:8000. Please start the backend (run `npm run dev` or `npm run backend` from the project root).";
+}
+
 async function request(path, options = {}) {
   const token = getStoredToken();
   const headers = { ...(options.headers || {}) };
@@ -25,23 +41,40 @@ async function request(path, options = {}) {
     headers.Authorization = `Bearer ${token}`;
   }
 
-  const res = await fetch(`${API_BASE}${path}`, { ...options, headers });
-  let data = null;
+  let res;
+  try {
+    res = await fetch(`${API_BASE}${path}`, { ...options, headers });
+  } catch {
+    const err = new Error(getBackendUnreachableMessage());
+    err.status = 0;
+    throw err;
+  }
+
+  const contentType = res.headers.get("content-type") || "";
   const text = await res.text();
-  if (text) {
+  const looksHtml = isHtmlPayload(contentType, text);
+
+  if (path.startsWith("/api/") && looksHtml) {
+    const err = new Error(getBackendUnreachableMessage());
+    err.status = res.status || 404;
+    throw err;
+  }
+
+  let data = null;
+  if (text && !looksHtml) {
     try {
       data = JSON.parse(text);
     } catch {
-      data = { detail: text };
+      data = { detail: text.slice(0, 300) };
     }
   }
+
   if (!res.ok) {
     let message =
       (data && (data.detail || data.message)) ||
       `Request failed with status ${res.status}`;
     if (!text && [500, 502, 503, 504].includes(res.status) && path.startsWith("/api/")) {
-      message =
-        "Cannot reach the VidyaGuide backend API on http://127.0.0.1:8000. Please start the backend (run `npm run dev` or `npm run backend` from the project root).";
+      message = getBackendUnreachableMessage();
     }
     const err = new Error(message);
     err.status = res.status;

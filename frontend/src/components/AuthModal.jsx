@@ -87,7 +87,7 @@ export function AuthModal({ isOpen, initialMode = "register", onClose, onAuthent
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ duration: 0.28, ease: EASE_CLASSIC }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-md overflow-hidden rounded-xl border border-brass/30 bg-paper p-7 text-navy shadow-2xl dark:border-brass-soft/30 dark:bg-navy dark:text-paper"
+            className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-xl border border-brass/30 bg-paper p-6 text-navy shadow-2xl sm:p-7 dark:border-brass-soft/30 dark:bg-navy dark:text-paper"
           >
             <button
               type="button"
@@ -149,7 +149,7 @@ export function AuthModal({ isOpen, initialMode = "register", onClose, onAuthent
             </div>
 
             {error && (
-              <div className="mb-4 rounded-lg border border-oxblood/30 bg-oxblood/10 px-3.5 py-2.5 text-xs font-medium text-oxblood dark:border-oxblood-light/40 dark:bg-oxblood/25 dark:text-paper">
+              <div className="mb-4 break-words rounded-lg border border-oxblood/30 bg-oxblood/10 px-3.5 py-2.5 text-xs font-medium leading-relaxed text-oxblood dark:border-oxblood-light/40 dark:bg-oxblood/25 dark:text-paper">
                 {error}
               </div>
             )}

@@ -5,7 +5,7 @@ export function ErrorBanner({ message, onDismiss }) {
   return (
     <div className="flex items-start gap-3 rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-sm text-rose-800">
       <AlertCircle className="mt-0.5 h-4 w-4 shrink-0 text-rose-600" />
-      <p className="flex-1 leading-relaxed">{message}</p>
+      <p className="min-w-0 flex-1 break-words leading-relaxed">{message}</p>
       {onDismiss && (
         <button
           onClick={onDismiss}
