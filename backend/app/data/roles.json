@@ -1,0 +1,5400 @@
+{
+  "streams": [
+    {
+      "name": "Pharmacy",
+      "courses": [
+        {
+          "name": "D.Pharm",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Internship / Practical Training",
+            "Graduated"
+          ],
+          "roles": [
+            "Community/Hospital Pharmacist",
+            "Quality Assurance (QA)",
+            "Quality Control (QC)",
+            "Pharmaceutical Production",
+            "Regulatory Affairs",
+            "Pharmacovigilance",
+            "Medical Coding",
+            "Medical Representative"
+          ]
+        },
+        {
+          "name": "B.Pharm",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Community/Hospital Pharmacist",
+            "Quality Assurance (QA)",
+            "Quality Control (QC)",
+            "Pharmaceutical Production",
+            "Regulatory Affairs",
+            "Pharmacovigilance",
+            "Medical Coding",
+            "Medical Representative"
+          ]
+        },
+        {
+          "name": "Pharm.D",
+          "duration_years": 6,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "5th Year",
+            "6th Year (Internship)",
+            "Graduated"
+          ],
+          "roles": [
+            "Clinical Pharmacist",
+            "Clinical Research",
+            "Pharmacovigilance",
+            "Medical Writer"
+          ]
+        },
+        {
+          "name": "M.Pharm - Pharmaceutics",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Pharmaceutical Production",
+            "Quality Assurance (QA)",
+            "Regulatory Affairs",
+            "Quality Control (QC)"
+          ]
+        },
+        {
+          "name": "M.Pharm - Pharmacology",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Pharmacovigilance",
+            "Clinical Research",
+            "Medical Writer",
+            "Medical Coding"
+          ]
+        },
+        {
+          "name": "M.Pharm - Pharmaceutical Chemistry",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Quality Control (QC)",
+            "Lab Analyst",
+            "Quality Assurance (QA)",
+            "Regulatory Affairs"
+          ]
+        },
+        {
+          "name": "M.Pharm - Quality Assurance",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Quality Assurance (QA)",
+            "Regulatory Affairs",
+            "Quality Control (QC)",
+            "Pharmaceutical Production"
+          ]
+        },
+        {
+          "name": "M.Pharm - Regulatory Affairs",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Regulatory Affairs",
+            "Quality Assurance (QA)",
+            "Pharmacovigilance",
+            "Medical Writer"
+          ]
+        },
+        {
+          "name": "M.Pharm - Industrial Pharmacy",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Pharmaceutical Production",
+            "Quality Assurance (QA)",
+            "Quality Control (QC)",
+            "Operations Executive"
+          ]
+        },
+        {
+          "name": "M.Pharm - Pharmacognosy",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Quality Control (QC)",
+            "Lab Analyst",
+            "Clinical Research",
+            "Quality Assurance (QA)"
+          ]
+        },
+        {
+          "name": "M.Pharm - Pharmacy Practice",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Clinical Pharmacist",
+            "Clinical Research",
+            "Pharmacovigilance",
+            "Medical Writer",
+            "Regulatory Affairs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Engineering",
+      "courses": [
+        {
+          "name": "CSE / IT / AI",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "DevOps Engineer",
+            "Cybersecurity Analyst",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "CSE - Core (Computer Science)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "DevOps Engineer",
+            "Cybersecurity Analyst",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "CSE - AI & Machine Learning (AIML / CSM)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Machine Learning Engineer",
+            "Data Analyst",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Frontend Developer",
+            "DevOps Engineer"
+          ]
+        },
+        {
+          "name": "CSE - Data Science (CSD)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "CSE - Cyber Security (CSC)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Cybersecurity Analyst",
+            "Network Engineer",
+            "DevOps Engineer",
+            "Backend Developer",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "CSE - IoT & Edge Computing (CSO)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "IoT Engineer",
+            "Embedded Systems Engineer",
+            "Backend Developer",
+            "Network Engineer"
+          ]
+        },
+        {
+          "name": "CSE - Software Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "DevOps Engineer",
+            "Cybersecurity Analyst",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "Information Technology (IT)",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "DevOps Engineer",
+            "Cybersecurity Analyst",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "ECE",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Embedded Systems Engineer",
+            "VLSI Engineer",
+            "IoT Engineer",
+            "Network Engineer"
+          ]
+        },
+        {
+          "name": "ECE - VLSI Design",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "VLSI Engineer",
+            "Embedded Systems Engineer",
+            "IoT Engineer",
+            "Quality Engineer"
+          ]
+        },
+        {
+          "name": "ECE - Embedded Systems",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Embedded Systems Engineer",
+            "IoT Engineer",
+            "VLSI Engineer",
+            "Network Engineer"
+          ]
+        },
+        {
+          "name": "ECE - Robotics & Automation",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Embedded Systems Engineer",
+            "PLC / SCADA Engineer",
+            "IoT Engineer",
+            "CAD Design Engineer"
+          ]
+        },
+        {
+          "name": "EEE",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Power Systems Engineer",
+            "PLC / SCADA Engineer",
+            "Electrical Design Engineer"
+          ]
+        },
+        {
+          "name": "EEE - Power Systems",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Power Systems Engineer",
+            "PLC / SCADA Engineer",
+            "Electrical Design Engineer"
+          ]
+        },
+        {
+          "name": "EEE - Control & Instrumentation",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "PLC / SCADA Engineer",
+            "Electrical Design Engineer",
+            "Embedded Systems Engineer",
+            "Power Systems Engineer"
+          ]
+        },
+        {
+          "name": "Mechanical",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "CAD Design Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "Automobile Engineer"
+          ]
+        },
+        {
+          "name": "Mechanical - Automobile Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Automobile Engineer",
+            "CAD Design Engineer",
+            "Production Engineer",
+            "Quality Engineer"
+          ]
+        },
+        {
+          "name": "Mechanical - Mechatronics",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "PLC / SCADA Engineer",
+            "CAD Design Engineer",
+            "Embedded Systems Engineer",
+            "Production Engineer"
+          ]
+        },
+        {
+          "name": "Mechanical - Production & Industrial",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Production Engineer",
+            "Quality Engineer",
+            "Operations Executive",
+            "CAD Design Engineer"
+          ]
+        },
+        {
+          "name": "Mechanical - Aerospace Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "CAD Design Engineer",
+            "Quality Engineer",
+            "Production Engineer"
+          ]
+        },
+        {
+          "name": "Civil",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Site Engineer",
+            "Structural Design Engineer",
+            "Quantity Surveyor"
+          ]
+        },
+        {
+          "name": "Civil - Structural Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Structural Design Engineer",
+            "Site Engineer",
+            "Quantity Surveyor"
+          ]
+        },
+        {
+          "name": "Civil - Construction Management",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Site Engineer",
+            "Quantity Surveyor",
+            "Operations Executive"
+          ]
+        },
+        {
+          "name": "Civil - Environmental Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Site Engineer",
+            "Quality Engineer",
+            "Lab Analyst"
+          ]
+        },
+        {
+          "name": "Chemical Engineering",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Production Engineer",
+            "Quality Control (QC)",
+            "Quality Assurance (QA)",
+            "Lab Analyst"
+          ]
+        },
+        {
+          "name": "Biotechnology / Biomedical",
+          "duration_years": 4,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "4th Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Lab Analyst",
+            "Quality Control (QC)",
+            "Clinical Research",
+            "Medical Coding",
+            "Pharmacovigilance"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Diploma",
+      "courses": [
+        {
+          "name": "Diploma in Computer Engineering (DCME)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Web Developer",
+            "IT Support",
+            "Frontend Developer",
+            "QA Tester",
+            "Data Analyst"
+          ]
+        },
+        {
+          "name": "Diploma in Information Technology (DIT)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Web Developer",
+            "IT Support",
+            "Network Engineer",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "Diploma in AI & Machine Learning",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "Web Developer",
+            "IT Support",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "Diploma in Electronics & Communication (DECE)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Embedded Systems Engineer",
+            "IoT Engineer",
+            "Network Engineer",
+            "IT Support"
+          ]
+        },
+        {
+          "name": "Diploma in Electrical & Electronics (DEEE)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Electrical Design Engineer",
+            "PLC / SCADA Engineer",
+            "Power Systems Engineer"
+          ]
+        },
+        {
+          "name": "Diploma in Mechanical Engineering (DME)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "CAD Design Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "Automobile Engineer"
+          ]
+        },
+        {
+          "name": "Diploma in Automobile Engineering",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Automobile Engineer",
+            "Production Engineer",
+            "Quality Engineer",
+            "CAD Design Engineer"
+          ]
+        },
+        {
+          "name": "Diploma in Civil Engineering (DCE)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Site Engineer",
+            "Quantity Surveyor",
+            "Structural Design Engineer"
+          ]
+        },
+        {
+          "name": "Diploma in Chemical Engineering",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Production Engineer",
+            "Quality Control (QC)",
+            "Lab Analyst"
+          ]
+        },
+        {
+          "name": "Diploma in Pharmacy (D.Pharm)",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Internship / Practical Training",
+            "Graduated"
+          ],
+          "roles": [
+            "Community/Hospital Pharmacist",
+            "Quality Assurance (QA)",
+            "Quality Control (QC)",
+            "Pharmaceutical Production",
+            "Regulatory Affairs",
+            "Pharmacovigilance",
+            "Medical Coding",
+            "Medical Representative"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Degree",
+      "courses": [
+        {
+          "name": "BCA",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Web Developer",
+            "Data Analyst",
+            "IT Support",
+            "Frontend Developer",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "B.Sc Computers",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Web Developer",
+            "Data Analyst",
+            "IT Support",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "B.Sc Data Science / AI",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Web Developer",
+            "IT Support"
+          ]
+        },
+        {
+          "name": "B.Sc Life Sciences / Chemistry",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Lab Analyst",
+            "Quality Control (QC)",
+            "Clinical Data Coordinator",
+            "Pharmacovigilance"
+          ]
+        },
+        {
+          "name": "B.Sc Biotechnology / Microbiology",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Lab Analyst",
+            "Quality Control (QC)",
+            "Clinical Research",
+            "Clinical Data Coordinator"
+          ]
+        },
+        {
+          "name": "B.Com",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Accountant",
+            "Tax Assistant",
+            "Banking Associate",
+            "Financial Analyst"
+          ]
+        },
+        {
+          "name": "B.Com - Computers",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Accountant",
+            "Tax Assistant",
+            "Data Analyst",
+            "Banking Associate",
+            "Financial Analyst"
+          ]
+        },
+        {
+          "name": "B.Com - Accounting & Finance",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Accountant",
+            "Financial Analyst",
+            "Tax Assistant",
+            "Banking Associate"
+          ]
+        },
+        {
+          "name": "B.Com - Banking & Insurance",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Banking Associate",
+            "Financial Analyst",
+            "Sales Executive",
+            "Accountant"
+          ]
+        },
+        {
+          "name": "BBA",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "HR Executive",
+            "Marketing Executive",
+            "Sales Executive",
+            "Operations Executive"
+          ]
+        },
+        {
+          "name": "BBA - Marketing & Digital",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Marketing Executive",
+            "Sales Executive",
+            "Content Writer",
+            "Customer Success"
+          ]
+        },
+        {
+          "name": "BBA - Finance",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Financial Analyst",
+            "Banking Associate",
+            "Accountant",
+            "Tax Assistant"
+          ]
+        },
+        {
+          "name": "BBA - Human Resources (HR)",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "HR Executive",
+            "Customer Success",
+            "Operations Executive"
+          ]
+        },
+        {
+          "name": "BA",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Content Writer",
+            "Customer Success",
+            "HR Executive",
+            "Journalism"
+          ]
+        },
+        {
+          "name": "BA - Journalism & Mass Comm",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Journalism",
+            "Content Writer",
+            "Marketing Executive",
+            "Customer Success"
+          ]
+        },
+        {
+          "name": "BA - English / Literature",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Content Writer",
+            "Journalism",
+            "Customer Success",
+            "HR Executive"
+          ]
+        },
+        {
+          "name": "BA - Economics",
+          "duration_years": 3,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "3rd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Financial Analyst",
+            "Data Analyst",
+            "Banking Associate",
+            "Content Writer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MBA",
+      "courses": [
+        {
+          "name": "MBA - Finance",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Financial Analyst",
+            "Banking Associate",
+            "Accountant",
+            "Tax Assistant"
+          ]
+        },
+        {
+          "name": "MBA - Human Resources (HR)",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "HR Executive",
+            "Operations Executive",
+            "Customer Success"
+          ]
+        },
+        {
+          "name": "MBA - Marketing",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Marketing Executive",
+            "Sales Executive",
+            "Content Writer",
+            "Customer Success"
+          ]
+        },
+        {
+          "name": "MBA - Business Analytics",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "Financial Analyst",
+            "Operations Executive",
+            "Marketing Executive"
+          ]
+        },
+        {
+          "name": "MBA - Operations & Supply Chain",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Operations Executive",
+            "Production Engineer",
+            "Quality Engineer",
+            "Data Analyst"
+          ]
+        },
+        {
+          "name": "MBA - Healthcare & Pharma Management",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Medical Representative",
+            "Regulatory Affairs",
+            "Quality Assurance (QA)",
+            "Clinical Research",
+            "Operations Executive"
+          ]
+        },
+        {
+          "name": "MBA - IT & Systems",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "QA Tester",
+            "IT Support",
+            "Operations Executive",
+            "Customer Success"
+          ]
+        },
+        {
+          "name": "MBA - Entrepreneurship & Sales",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Sales Executive",
+            "Marketing Executive",
+            "Operations Executive",
+            "Customer Success"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MCA",
+      "courses": [
+        {
+          "name": "MCA - Core / Software Development",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Developer",
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "DevOps Engineer",
+            "Cybersecurity Analyst",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "MCA - AI & Machine Learning",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Machine Learning Engineer",
+            "Data Analyst",
+            "Backend Developer",
+            "Full-Stack Developer"
+          ]
+        },
+        {
+          "name": "MCA - Data Science & Analytics",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Data Analyst",
+            "Machine Learning Engineer",
+            "Backend Developer",
+            "QA Tester"
+          ]
+        },
+        {
+          "name": "MCA - Cloud & DevOps",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "DevOps Engineer",
+            "Backend Developer",
+            "Cybersecurity Analyst",
+            "Network Engineer"
+          ]
+        },
+        {
+          "name": "MCA - Cyber Security",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Cybersecurity Analyst",
+            "Network Engineer",
+            "DevOps Engineer",
+            "Backend Developer"
+          ]
+        },
+        {
+          "name": "MCA - Full-Stack Web Development",
+          "duration_years": 2,
+          "years": [
+            "1st Year",
+            "2nd Year",
+            "Graduated"
+          ],
+          "roles": [
+            "Full-Stack Developer",
+            "Frontend Developer",
+            "Backend Developer",
+            "Web Developer",
+            "QA Tester"
+          ]
+        }
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "name": "Community/Hospital Pharmacist",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Dispenses medications safely, counsels patients, manages pharmacy inventory, and supports hospital drug care.",
+      "core_skills": [
+        "Prescription Dispensing",
+        "Pharmacology",
+        "Patient Counseling",
+        "Inventory Management",
+        "Drug Interactions",
+        "Regulatory Compliance"
+      ],
+      "nice_to_have_skills": [
+        "Hospital Pharmacy",
+        "Clinical Documentation",
+        "Cold Chain Management",
+        "POS Software",
+        "Communication"
+      ],
+      "project_keywords": [
+        "hospital",
+        "pharmacy",
+        "dispensing",
+        "training",
+        "internship",
+        "prescription",
+        "inventory",
+        "patient",
+        "clinic",
+        "lab",
+        "camp"
+      ],
+      "branches": [
+        "d.pharm",
+        "b.pharm",
+        "pharm.d",
+        "pharmacy"
+      ],
+      "aliases": {
+        "dispensing": "Prescription Dispensing",
+        "counseling": "Patient Counseling",
+        "patient care": "Patient Counseling",
+        "stock management": "Inventory Management",
+        "adr": "Drug Interactions",
+        "gmp": "Regulatory Compliance",
+        "pharmacy act": "Regulatory Compliance"
+      },
+      "license_requirements": [
+        {
+          "name": "Registered Pharmacist License (State Pharmacy Council / PCI)",
+          "required": true,
+          "note": "Mandatory to legally dispense medicines in India — verify with the official body (your State Pharmacy Council / PCI)."
+        },
+        {
+          "name": "Practical Training (500 hours for D.Pharm)",
+          "required": false,
+          "note": "Required for D.Pharm registration — verify with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Prescription Dispensing",
+          "topic": "Prescription reading, dosage checks & dispensing ethics",
+          "milestone": "Practice reviewing 15 sample prescriptions checking dose, frequency, and legibility."
+        },
+        {
+          "skill": "Drug Interactions",
+          "topic": "Pharmacology refresh & common drug-drug interactions",
+          "milestone": "Build a quick-reference chart of 20 high-alert medications and interactions."
+        },
+        {
+          "skill": "Patient Counseling",
+          "topic": "Patient counseling & OTC guidance",
+          "milestone": "Draft clear counseling scripts for 5 chronic-care medicines (diabetes, BP, asthma)."
+        },
+        {
+          "skill": "Inventory Management",
+          "topic": "FEFO stock control, expiry tracking & cold chain",
+          "milestone": "Create a mock pharmacy inventory sheet tracking batch, expiry, and reorder level."
+        },
+        {
+          "skill": "Regulatory Compliance",
+          "topic": "Schedule H/H1/X records & NDPS compliance",
+          "milestone": "Summarize required dispensing registers and verify registration rules with your State Pharmacy Council."
+        },
+        {
+          "skill": "Hospital Pharmacy",
+          "topic": "Hospital workflow & practical training portfolio",
+          "milestone": "Document your hospital/retail training duties with measurable patient/stock metrics."
+        }
+      ]
+    },
+    {
+      "name": "Quality Assurance (QA)",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Oversees GMP systems, SOP compliance, batch record review, audits, and CAPA in pharmaceutical manufacturing.",
+      "core_skills": [
+        "GMP",
+        "SOP Writing",
+        "Documentation",
+        "CAPA",
+        "Batch Record Review",
+        "Quality Audits"
+      ],
+      "nice_to_have_skills": [
+        "ICH Guidelines",
+        "Deviation Handling",
+        "Change Control",
+        "Validation",
+        "Data Integrity"
+      ],
+      "project_keywords": [
+        "qa",
+        "quality assurance",
+        "gmp",
+        "sop",
+        "audit",
+        "capa",
+        "training",
+        "internship",
+        "validation",
+        "pharma",
+        "lab"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "m.pharm",
+        "pharmacy",
+        "chemistry",
+        "biotechnology"
+      ],
+      "aliases": {
+        "cgmp": "GMP",
+        "good manufacturing practice": "GMP",
+        "sop": "SOP Writing",
+        "bmr": "Batch Record Review",
+        "bpr": "Batch Record Review",
+        "alcoa": "Data Integrity",
+        "ich": "ICH Guidelines"
+      },
+      "license_requirements": [
+        {
+          "name": "State Pharmacy Council Registration (optional for industry QA, recommended)",
+          "required": false,
+          "note": "Check employer and regulatory criteria — verify with the official body (PCI / CDSCO)."
+        },
+        {
+          "name": "GMP / Schedule M Guidelines (CDSCO)",
+          "required": false,
+          "note": "Core compliance framework for pharma QA — verify with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "GMP",
+          "topic": "cGMP, Schedule M & ALCOA+ data integrity",
+          "milestone": "Write a 1-page summary mapping ALCOA+ principles to real lab/batch records."
+        },
+        {
+          "skill": "SOP Writing",
+          "topic": "Drafting clear Standard Operating Procedures (SOPs)",
+          "milestone": "Create 1 complete mock SOP for equipment cleaning or line clearance."
+        },
+        {
+          "skill": "Batch Record Review",
+          "topic": "BMR/BPR review & line clearance checks",
+          "milestone": "Complete a mock batch-record audit checklist identifying 5 common errors."
+        },
+        {
+          "skill": "CAPA",
+          "topic": "Deviations, root cause analysis (5-Why/Fishbone) & CAPA",
+          "milestone": "Write 1 sample deviation + CAPA report using the 5-Why method."
+        },
+        {
+          "skill": "Quality Audits",
+          "topic": "Internal audits & regulatory inspection readiness",
+          "milestone": "Prepare a mock audit readiness Q&A pack covering documentation control."
+        },
+        {
+          "skill": "Validation",
+          "topic": "Process & cleaning validation basics",
+          "milestone": "Document key IQ/OQ/PQ stages for a sample pharma equipment line."
+        }
+      ]
+    },
+    {
+      "name": "Quality Control (QC)",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Tests raw materials, intermediates, and finished products using analytical lab methods and GLP standards.",
+      "core_skills": [
+        "GLP",
+        "HPLC",
+        "UV Spectroscopy",
+        "Titration",
+        "Analytical Chemistry",
+        "Lab Documentation"
+      ],
+      "nice_to_have_skills": [
+        "Dissolution Testing",
+        "GC",
+        "Karl Fischer",
+        "OOS Investigation",
+        "Pharmacopoeia Standards"
+      ],
+      "project_keywords": [
+        "qc",
+        "quality control",
+        "hplc",
+        "uv",
+        "titration",
+        "lab",
+        "analysis",
+        "assay",
+        "dissolution",
+        "internship",
+        "training",
+        "chemistry"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "pharmacy",
+        "chemistry",
+        "life sciences",
+        "biotechnology",
+        "b.sc"
+      ],
+      "aliases": {
+        "good laboratory practice": "GLP",
+        "uv-vis": "UV Spectroscopy",
+        "spectroscopy": "UV Spectroscopy",
+        "ip": "Pharmacopoeia Standards",
+        "usp": "Pharmacopoeia Standards",
+        "bp": "Pharmacopoeia Standards",
+        "gas chromatography": "GC"
+      },
+      "license_requirements": [
+        {
+          "name": "Pharmacopoeia Standards (IP / USP / BP)",
+          "required": false,
+          "note": "Reference standards for QC testing — verify with the official body (IPC / CDSCO)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "GLP",
+          "topic": "Good Laboratory Practices & lab safety calibration",
+          "milestone": "Document calibration steps for an analytical balance and pH meter."
+        },
+        {
+          "skill": "Titration",
+          "topic": "Volumetric titration & assay calculations",
+          "milestone": "Solve 10 normality/molarity and percent-purity calculation exercises."
+        },
+        {
+          "skill": "UV Spectroscopy",
+          "topic": "UV-Vis spectrophotometry & Beer-Lambert law",
+          "milestone": "Prepare a calibration-curve summary with acceptance criteria."
+        },
+        {
+          "skill": "HPLC",
+          "topic": "HPLC fundamentals (columns, mobile phase, SST)",
+          "milestone": "Create a visual flowchart of HPLC operation and peak-purity checks."
+        },
+        {
+          "skill": "Dissolution Testing",
+          "topic": "Dissolution, disintegration & hardness testing",
+          "milestone": "Summarize pharmacopoeial tolerance limits for tablet QC tests."
+        },
+        {
+          "skill": "Lab Documentation",
+          "topic": "OOS/OOT handling & ALCOA+ lab notebooks",
+          "milestone": "Write a structured mock lab report following ALCOA+ rules."
+        }
+      ]
+    },
+    {
+      "name": "Pharmaceutical Production",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Manages tablet, capsule, liquid, or sterile manufacturing lines while following GMP and safety SOPs.",
+      "core_skills": [
+        "GMP",
+        "Dosage Form Manufacturing",
+        "Batch Record Management",
+        "Line Clearance",
+        "Equipment Operation",
+        "Industrial Safety"
+      ],
+      "nice_to_have_skills": [
+        "Granulation",
+        "Compression & Coating",
+        "Packaging Operations",
+        "Cleanroom Practices",
+        "Yield Calculation"
+      ],
+      "project_keywords": [
+        "production",
+        "manufacturing",
+        "tablet",
+        "capsule",
+        "granulation",
+        "industrial training",
+        "internship",
+        "plant",
+        "pharma",
+        "formulation"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "pharmacy",
+        "chemical"
+      ],
+      "aliases": {
+        "cgmp": "GMP",
+        "bmr": "Batch Record Management",
+        "formulation": "Dosage Form Manufacturing",
+        "tableting": "Compression & Coating",
+        "sterile": "Cleanroom Practices"
+      },
+      "license_requirements": [
+        {
+          "name": "Approved Chemist / Manufacturing License rules (Drugs & Cosmetics Act)",
+          "required": false,
+          "note": "Supervision qualifications vary by state/category — verify with the official body (CDSCO / State FDA)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "GMP",
+          "topic": "GMP manufacturing hygiene & gowning protocols",
+          "milestone": "Map a step-by-step cleanroom entry and line-clearance checklist."
+        },
+        {
+          "skill": "Dosage Form Manufacturing",
+          "topic": "Oral solid dosage workflow (dispensing to coating)",
+          "milestone": "Diagram granulation, drying, blending, compression, and coating defects."
+        },
+        {
+          "skill": "Equipment Operation",
+          "topic": "Core machinery (RMG, FBD, tablet press, blister pack)",
+          "milestone": "Write 1-page critical process parameters (CPP) for two machines."
+        },
+        {
+          "skill": "Batch Record Management",
+          "topic": "In-process quality checks & yield reconciliation",
+          "milestone": "Complete a sample BMR yield-calculation sheet (tolerance limits)."
+        },
+        {
+          "skill": "Packaging Operations",
+          "topic": "Primary/secondary packaging & label reconciliation",
+          "milestone": "List key packaging inspection checks to prevent mix-ups."
+        },
+        {
+          "skill": "Industrial Safety",
+          "topic": "Plant safety, EHS & industrial training story",
+          "milestone": "Rewrite your industrial training bullets with batch/shift/safety clarity."
+        }
+      ]
+    },
+    {
+      "name": "Regulatory Affairs",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Prepares drug approval dossiers, manages regulatory submissions, and tracks labeling and compliance updates.",
+      "core_skills": [
+        "Regulatory Guidelines",
+        "Dossier Preparation",
+        "CTD / eCTD",
+        "Drug Labeling",
+        "Documentation",
+        "Compliance"
+      ],
+      "nice_to_have_skills": [
+        "CDSCO / FDA / EMA",
+        "ICH Guidelines",
+        "Lifecycle Management",
+        "ANDA / NDA",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "regulatory",
+        "dossier",
+        "ctd",
+        "ectd",
+        "cdsco",
+        "fda",
+        "labeling",
+        "compliance",
+        "internship",
+        "training",
+        "project"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "m.pharm",
+        "pharm.d",
+        "pharmacy"
+      ],
+      "aliases": {
+        "ctd": "CTD / eCTD",
+        "ectd": "CTD / eCTD",
+        "cdsco": "CDSCO / FDA / EMA",
+        "usfda": "CDSCO / FDA / EMA",
+        "ema": "CDSCO / FDA / EMA",
+        "ich": "ICH Guidelines"
+      },
+      "license_requirements": [
+        {
+          "name": "Regulatory Guidelines Reference (CDSCO / ICH / USFDA)",
+          "required": false,
+          "note": "Check current submission guidelines directly — verify with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Regulatory Guidelines",
+          "topic": "Global regulatory agencies (CDSCO, USFDA, EMA)",
+          "milestone": "Create a comparison table of drug-approval pathways across 3 agencies."
+        },
+        {
+          "skill": "CTD / eCTD",
+          "topic": "CTD Modules 1–5 structure & dossier organization",
+          "milestone": "Assemble a mock Module 1–3 checklist for a generic tablet product."
+        },
+        {
+          "skill": "ICH Guidelines",
+          "topic": "Key ICH Q/E/S guidelines (Q1A stability, Q8, E6)",
+          "milestone": "Summarize stability-testing zones and conditions (Zone IVb for India)."
+        },
+        {
+          "skill": "Drug Labeling",
+          "topic": "Packaging inserts, SmPC & labeling compliance",
+          "milestone": "Audit a public medicine label against required statutory disclosures."
+        },
+        {
+          "skill": "ANDA / NDA",
+          "topic": "Generic vs. innovator filings & bioequivalence",
+          "milestone": "Outline the end-to-end steps of an ANDA submission."
+        },
+        {
+          "skill": "Documentation",
+          "topic": "Change control, post-approval variations & MS Excel",
+          "milestone": "Build a regulatory submission tracker spreadsheet."
+        }
+      ]
+    },
+    {
+      "name": "Pharmacovigilance",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Monitors drug safety, processes adverse event reports (ICSRs), and supports signal detection and risk management.",
+      "core_skills": [
+        "ADR Reporting",
+        "ICSR Processing",
+        "Pharmacology",
+        "MedDRA Coding",
+        "Drug Safety",
+        "Medical Terminology"
+      ],
+      "nice_to_have_skills": [
+        "ICH E2B / E2C",
+        "Causality Assessment",
+        "Narrative Writing",
+        "PvPI Guidelines",
+        "Argus Safety"
+      ],
+      "project_keywords": [
+        "pharmacovigilance",
+        "pv",
+        "adr",
+        "icsr",
+        "safety",
+        "meddra",
+        "clinical",
+        "case",
+        "internship",
+        "training",
+        "hospital"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "pharm.d",
+        "m.pharm",
+        "pharmacy",
+        "life sciences"
+      ],
+      "aliases": {
+        "adr": "ADR Reporting",
+        "adverse drug reaction": "ADR Reporting",
+        "icsr": "ICSR Processing",
+        "meddra": "MedDRA Coding",
+        "pvpi": "PvPI Guidelines",
+        "argus": "Argus Safety"
+      },
+      "license_requirements": [
+        {
+          "name": "PvPI / IPC Pharmacovigilance Programme Guidelines",
+          "required": false,
+          "note": "India's national drug-safety reporting framework — verify with the official body (IPC / CDSCO)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "ADR Reporting",
+          "topic": "Pharmacovigilance basics, ADRs & PvPI reporting",
+          "milestone": "Complete a mock ADR reporting form for a hypothetical case scenario."
+        },
+        {
+          "skill": "ICSR Processing",
+          "topic": "ICSR workflow (triage, data entry, QC, submission)",
+          "milestone": "List the 4 minimum criteria for a valid ICSR and seriousness criteria."
+        },
+        {
+          "skill": "MedDRA Coding",
+          "topic": "MedDRA hierarchy (LLT, PT, HLT, HLGT, SOC)",
+          "milestone": "Map 10 clinical symptoms to accurate drug-safety terms."
+        },
+        {
+          "skill": "Causality Assessment",
+          "topic": "WHO-UMC & Naranjo causality assessment scales",
+          "milestone": "Score 2 sample adverse-event scenarios using Naranjo."
+        },
+        {
+          "skill": "Narrative Writing",
+          "topic": "Clear, objective safety case narrative writing",
+          "milestone": "Draft 1 concise 150-word chronological ICSR case narrative."
+        },
+        {
+          "skill": "ICH E2B / E2C",
+          "topic": "Reporting timelines (7/15-day) & PSUR/PBRER basics",
+          "milestone": "Build a quick-reference sheet of expedited vs. periodic safety deadlines."
+        }
+      ]
+    },
+    {
+      "name": "Medical Coding",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Translates clinical diagnoses and procedures into standardized billing codes (ICD-10-CM, CPT, HCPCS).",
+      "core_skills": [
+        "ICD-10-CM",
+        "CPT Coding",
+        "Anatomy & Physiology",
+        "Medical Terminology",
+        "HCPCS",
+        "HIPAA Compliance"
+      ],
+      "nice_to_have_skills": [
+        "Modifier Rules",
+        "RCM Basics",
+        "Clinical Chart Review",
+        "Attention to Detail",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "medical coding",
+        "icd",
+        "cpt",
+        "hcpcs",
+        "anatomy",
+        "terminology",
+        "chart",
+        "training",
+        "internship",
+        "hospital",
+        "billing"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "pharm.d",
+        "pharmacy",
+        "life sciences",
+        "biotechnology"
+      ],
+      "aliases": {
+        "icd-10": "ICD-10-CM",
+        "icd10": "ICD-10-CM",
+        "cpt": "CPT Coding",
+        "hipaa": "HIPAA Compliance",
+        "rcm": "RCM Basics"
+      },
+      "license_requirements": [
+        {
+          "name": "CPC (Certified Professional Coder) — AAPC",
+          "required": false,
+          "note": "Widely requested certification for medical coders — verify exam eligibility and fees with the official body (AAPC)."
+        },
+        {
+          "name": "CCS — AHIMA (alternative credential)",
+          "required": false,
+          "note": "Hospital/inpatient coding credential — verify with the official body (AHIMA)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Anatomy & Physiology",
+          "topic": "Body systems & clinical medical terminology",
+          "milestone": "Create flashcards for 50 common prefixes, roots, and suffixes."
+        },
+        {
+          "skill": "ICD-10-CM",
+          "topic": "ICD-10-CM guidelines & diagnosis coding rules",
+          "milestone": "Practice assigning primary and secondary codes to 10 sample cases."
+        },
+        {
+          "skill": "CPT Coding",
+          "topic": "CPT sections (E/M, Surgery, Radiology, Lab)",
+          "milestone": "Summarize key E/M level-selection factors."
+        },
+        {
+          "skill": "HCPCS",
+          "topic": "HCPCS Level II & modifier usage basics",
+          "milestone": "Build a cheat sheet of the 10 most common modifiers (e.g., 25, 59)."
+        },
+        {
+          "skill": "HIPAA Compliance",
+          "topic": "Healthcare privacy (HIPAA) & RCM claim lifecycle",
+          "milestone": "Diagram the Revenue Cycle from patient check-in to claim payment."
+        },
+        {
+          "skill": "Clinical Chart Review",
+          "topic": "Timed mock chart-coding practice",
+          "milestone": "Complete 1 timed set of 15 mock coding questions with accuracy notes."
+        }
+      ]
+    },
+    {
+      "name": "Medical Representative",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Presents pharmaceutical products ethically to doctors and pharmacies, builds territory relationships, and drives sales targets.",
+      "core_skills": [
+        "Product Knowledge",
+        "Pharmacology",
+        "Communication",
+        "Territory Management",
+        "Sales Presentation",
+        "Relationship Building"
+      ],
+      "nice_to_have_skills": [
+        "Negotiation",
+        "CRM Reporting",
+        "Market Research",
+        "Objection Handling",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "sales",
+        "marketing",
+        "medical",
+        "presentation",
+        "training",
+        "internship",
+        "clinic",
+        "hospital",
+        "campaign",
+        "event",
+        "pharmacy"
+      ],
+      "branches": [
+        "b.pharm",
+        "d.pharm",
+        "pharmacy",
+        "bba",
+        "b.sc"
+      ],
+      "aliases": {
+        "detailing": "Sales Presentation",
+        "mr": "Product Knowledge",
+        "crm": "CRM Reporting",
+        "doctor calls": "Relationship Building"
+      },
+      "license_requirements": [
+        {
+          "name": "UCPMP (Uniform Code for Pharmaceutical Marketing Practices)",
+          "required": false,
+          "note": "Ethical pharma marketing guidelines in India — verify with the official body (Dept. of Pharmaceuticals)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Pharmacology",
+          "topic": "Therapeutic segments & key product detailing",
+          "milestone": "Prepare a 2-minute detailing pitch for 3 sample OTC/chronic drugs."
+        },
+        {
+          "skill": "Sales Presentation",
+          "topic": "Effective doctor-call structure & scientific detailing",
+          "milestone": "Write a structured opening, benefit proof, and closing script."
+        },
+        {
+          "skill": "Objection Handling",
+          "topic": "Handling price, efficacy & competitor objections",
+          "milestone": "Draft calm, evidence-based replies to 8 common doctor objections."
+        },
+        {
+          "skill": "Territory Management",
+          "topic": "Daily call planning, chemist audits & coverage",
+          "milestone": "Design a mock 5-day territory route & call-frequency plan."
+        },
+        {
+          "skill": "CRM Reporting",
+          "topic": "RCPA (Retail Chemist Prescription Audit) & CRM",
+          "milestone": "Track mock clinic coverage and sales funnel metrics in Excel."
+        },
+        {
+          "skill": "Communication",
+          "topic": "Ethical pharma promotion & body language",
+          "milestone": "Record and review 1 concise mock detailing presentation."
+        }
+      ]
+    },
+    {
+      "name": "Clinical Pharmacist",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Collaborates with physicians during ward rounds to optimize drug therapy, prevent medication errors, and counsel patients.",
+      "core_skills": [
+        "Therapeutics",
+        "Prescription Review",
+        "Drug Interactions",
+        "Patient Counseling",
+        "Ward Rounds",
+        "Medication Reconciliation"
+      ],
+      "nice_to_have_skills": [
+        "SOAP Notes",
+        "Antibiotic Stewardship",
+        "TDM",
+        "ADR Monitoring",
+        "Evidence-Based Medicine"
+      ],
+      "project_keywords": [
+        "clinical",
+        "ward",
+        "hospital",
+        "clerkship",
+        "internship",
+        "rotation",
+        "patient",
+        "soap",
+        "pharm.d",
+        "case"
+      ],
+      "branches": [
+        "pharm.d",
+        "pharmacy"
+      ],
+      "aliases": {
+        "soap": "SOAP Notes",
+        "tdm": "TDM",
+        "medication therapy": "Therapeutics",
+        "ward round": "Ward Rounds"
+      },
+      "license_requirements": [
+        {
+          "name": "Registered Pharmacist License (State Pharmacy Council / PCI)",
+          "required": true,
+          "note": "Mandatory to practice as a pharmacist — verify with the official body (PCI / State Pharmacy Council)."
+        },
+        {
+          "name": "Pharm.D 6th Year Internship Completion",
+          "required": true,
+          "note": "Required for Pharm.D degree and clinical practice — verify with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Medication Reconciliation",
+          "topic": "Admission/discharge medication reconciliation",
+          "milestone": "Document 2 complete mock medication reconciliation cases."
+        },
+        {
+          "skill": "SOAP Notes",
+          "topic": "Structured SOAP notes & case presentations",
+          "milestone": "Write 3 de-identified SOAP case notes from ward-round scenarios."
+        },
+        {
+          "skill": "Drug Interactions",
+          "topic": "Renal/hepatic dosing & high-alert interactions",
+          "milestone": "Build a quick dosing-adjustment checklist for common antibiotics."
+        },
+        {
+          "skill": "Antibiotic Stewardship",
+          "topic": "Rational antibiotic use & culture review",
+          "milestone": "Summarize empirical vs. targeted therapy principles in 1 page."
+        },
+        {
+          "skill": "Patient Counseling",
+          "topic": "Discharge counseling & adherence checks",
+          "milestone": "Create a patient-friendly inhaler/insulin counseling checklist."
+        },
+        {
+          "skill": "Therapeutics",
+          "topic": "Evidence-based guideline appraisal",
+          "milestone": "Summarize key updates from 1 clinical practice guideline."
+        }
+      ]
+    },
+    {
+      "name": "Clinical Research",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Coordinates clinical trials under ICH-GCP, managing protocols, informed consent, trial data, and ethics compliance.",
+      "core_skills": [
+        "ICH-GCP",
+        "Clinical Trial Phases",
+        "Informed Consent",
+        "Protocol Compliance",
+        "Ethics Committee Docs",
+        "Source Data Verification"
+      ],
+      "nice_to_have_skills": [
+        "EDC Systems",
+        "TMF / eTMF",
+        "NDCT Rules",
+        "SAE Reporting",
+        "Biostatistics Basics"
+      ],
+      "project_keywords": [
+        "clinical research",
+        "trial",
+        "gcp",
+        "consent",
+        "ethics",
+        "protocol",
+        "internship",
+        "rotation",
+        "pharm.d",
+        "study"
+      ],
+      "branches": [
+        "pharm.d",
+        "b.pharm",
+        "m.pharm",
+        "pharmacy",
+        "life sciences"
+      ],
+      "aliases": {
+        "gcp": "ICH-GCP",
+        "ich gcp": "ICH-GCP",
+        "icf": "Informed Consent",
+        "sdv": "Source Data Verification",
+        "edc": "EDC Systems",
+        "etmf": "TMF / eTMF",
+        "tmf": "TMF / eTMF"
+      },
+      "license_requirements": [
+        {
+          "name": "ICH-GCP Training Certificate & NDCT Rules 2019 (India)",
+          "required": false,
+          "note": "Standard expectation for clinical trial roles — verify with the official body (CDSCO / ICH)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "ICH-GCP",
+          "topic": "ICH-GCP (E6) principles & participant protection",
+          "milestone": "Summarize the core responsibilities of Sponsor, Investigator, and IEC."
+        },
+        {
+          "skill": "Clinical Trial Phases",
+          "topic": "Phases I–IV, randomization & blinding",
+          "milestone": "Build a 1-page chart comparing objectives, size, and endpoints of Phases I–IV."
+        },
+        {
+          "skill": "Informed Consent",
+          "topic": "Informed consent process (ICF) & essential elements",
+          "milestone": "Audit a sample ICF checklist for completeness and readability."
+        },
+        {
+          "skill": "Ethics Committee Docs",
+          "topic": "NDCT Rules 2019, IEC submissions & SAE timelines",
+          "milestone": "List required study start-up docs and serious adverse event timelines."
+        },
+        {
+          "skill": "Source Data Verification",
+          "topic": "CRF/eCRF completion, SDV & query resolution",
+          "milestone": "Spot and document 5 mock CRF data discrepancies."
+        },
+        {
+          "skill": "TMF / eTMF",
+          "topic": "Trial Master File (TMF) & monitoring visits",
+          "milestone": "Organize a mock essential-documents folder index."
+        }
+      ]
+    },
+    {
+      "name": "Medical Writer",
+      "domain": "pharmacy",
+      "requires_coding": false,
+      "description": "Authors clear scientific, clinical, and regulatory documents grounded in peer-reviewed evidence.",
+      "core_skills": [
+        "Scientific Writing",
+        "Literature Review",
+        "PubMed Search",
+        "Clinical Research",
+        "Editing & Proofreading",
+        "Citation Formatting"
+      ],
+      "nice_to_have_skills": [
+        "CSR / Protocol Writing",
+        "Publication Ethics",
+        "ICH Guidelines",
+        "Biostatistics Basics",
+        "Data Summarization"
+      ],
+      "project_keywords": [
+        "writing",
+        "thesis",
+        "review",
+        "publication",
+        "poster",
+        "article",
+        "pubmed",
+        "journal",
+        "dissertation",
+        "case report",
+        "internship"
+      ],
+      "branches": [
+        "pharm.d",
+        "m.pharm",
+        "b.pharm",
+        "pharmacy",
+        "life sciences",
+        "ba"
+      ],
+      "aliases": {
+        "pubmed": "PubMed Search",
+        "literature search": "Literature Review",
+        "csr": "CSR / Protocol Writing",
+        "referencing": "Citation Formatting"
+      },
+      "license_requirements": [
+        {
+          "name": "GPP / ICMJE / CONSORT Publication Guidelines",
+          "required": false,
+          "note": "Good publication practice standards — verify latest updates with the official body (ICMJE / ISMPP)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "PubMed Search",
+          "topic": "Structured PubMed/MeSH literature search",
+          "milestone": "Build a reproducible search string and screen 15 abstracts."
+        },
+        {
+          "skill": "Literature Review",
+          "topic": "Critical appraisal of clinical trials (CONSORT)",
+          "milestone": "Write a 1-page summary appraising 1 randomized controlled trial."
+        },
+        {
+          "skill": "Scientific Writing",
+          "topic": "Plain-language vs. regulatory writing tone",
+          "milestone": "Rewrite 1 dense abstract into a crisp 150-word plain-language summary."
+        },
+        {
+          "skill": "CSR / Protocol Writing",
+          "topic": "Structure of CSR, IB & clinical manuscripts",
+          "milestone": "Outline the IMRaD sections of a sample scientific manuscript."
+        },
+        {
+          "skill": "Citation Formatting",
+          "topic": "Reference managers & Vancouver/APA accuracy",
+          "milestone": "Format a sample bibliography with zero citation errors."
+        },
+        {
+          "skill": "Editing & Proofreading",
+          "topic": "Tables, figures & portfolio writing sample",
+          "milestone": "Polish 2 writing samples ready to share with recruiters."
+        }
+      ]
+    },
+    {
+      "name": "Frontend Developer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Builds responsive, accessible, interactive web interfaces.",
+      "core_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Git",
+        "Responsive Design"
+      ],
+      "nice_to_have_skills": [
+        "TypeScript",
+        "Tailwind CSS",
+        "REST APIs",
+        "Testing",
+        "Next.js",
+        "Accessibility"
+      ],
+      "project_keywords": [
+        "web",
+        "website",
+        "ui",
+        "frontend",
+        "react",
+        "responsive",
+        "portal",
+        "dashboard",
+        "app",
+        "css",
+        "javascript",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "computer science",
+        "it",
+        "ai",
+        "bca",
+        "b.sc computers",
+        "software"
+      ],
+      "aliases": {
+        "html5": "HTML",
+        "css3": "CSS",
+        "js": "JavaScript",
+        "es6": "JavaScript",
+        "reactjs": "React",
+        "react.js": "React",
+        "ts": "TypeScript",
+        "tailwind": "Tailwind CSS",
+        "github": "Git",
+        "rest api": "REST APIs",
+        "jest": "Testing",
+        "vitest": "Testing",
+        "nextjs": "Next.js",
+        "a11y": "Accessibility"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "JavaScript",
+          "topic": "Modern JavaScript (ES6+, async/await, DOM)",
+          "milestone": "Refactor a mini web project using modular ES6+ and fetch()."
+        },
+        {
+          "skill": "Git",
+          "topic": "Git & GitHub workflow (branches, PRs, commits)",
+          "milestone": "Push your project to GitHub with 5+ meaningful commits and a README."
+        },
+        {
+          "skill": "React",
+          "topic": "React components, props, state, and hooks",
+          "milestone": "Rebuild an existing UI page in React with reusable components."
+        },
+        {
+          "skill": "REST APIs",
+          "topic": "Consuming REST APIs with loading/error states",
+          "milestone": "Connect your React app to a public API with graceful states."
+        },
+        {
+          "skill": "TypeScript",
+          "topic": "TypeScript basics for safer UI code",
+          "milestone": "Add typed props and API response interfaces to your app."
+        },
+        {
+          "skill": "Testing",
+          "topic": "Frontend testing & deployment",
+          "milestone": "Write 3 component tests and deploy a live demo URL."
+        }
+      ]
+    },
+    {
+      "name": "Backend Developer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Designs APIs, databases, authentication, and server-side business logic.",
+      "core_skills": [
+        "Python",
+        "SQL",
+        "REST APIs",
+        "Git",
+        "Databases",
+        "FastAPI"
+      ],
+      "nice_to_have_skills": [
+        "Docker",
+        "Authentication",
+        "Redis",
+        "Testing",
+        "Linux",
+        "System Design"
+      ],
+      "project_keywords": [
+        "api",
+        "backend",
+        "server",
+        "database",
+        "sql",
+        "fastapi",
+        "django",
+        "flask",
+        "node",
+        "auth",
+        "crud",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "computer science",
+        "it",
+        "ai",
+        "bca",
+        "b.sc computers",
+        "software"
+      ],
+      "aliases": {
+        "py": "Python",
+        "postgres": "Databases",
+        "postgresql": "Databases",
+        "mysql": "SQL",
+        "sqlite": "SQL",
+        "mongodb": "Databases",
+        "dbms": "Databases",
+        "rest api": "REST APIs",
+        "github": "Git",
+        "jwt": "Authentication",
+        "pytest": "Testing",
+        "django": "FastAPI",
+        "flask": "FastAPI"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "SQL",
+          "topic": "Relational modeling & SQL queries (joins, indexes)",
+          "milestone": "Design a normalized 3-table schema with 10 queries."
+        },
+        {
+          "skill": "FastAPI",
+          "topic": "REST API design with validation & error handling",
+          "milestone": "Build a CRUD API with Pydantic schemas and clean HTTP codes."
+        },
+        {
+          "skill": "Authentication",
+          "topic": "Auth & security fundamentals (hashing, JWT)",
+          "milestone": "Add protected routes with token-based login."
+        },
+        {
+          "skill": "Testing",
+          "topic": "Automated API testing with pytest",
+          "milestone": "Write integration tests covering happy paths and errors."
+        },
+        {
+          "skill": "Docker",
+          "topic": "Dockerizing backend services & Linux basics",
+          "milestone": "Package your API with a Dockerfile."
+        },
+        {
+          "skill": "Git",
+          "topic": "OpenAPI docs, env config & GitHub polish",
+          "milestone": "Add clear README run steps and push clean commits."
+        }
+      ]
+    },
+    {
+      "name": "Full-Stack Developer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Ships end-to-end web applications across UI, API, database, and deployment.",
+      "core_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "SQL",
+        "Git",
+        "REST APIs"
+      ],
+      "nice_to_have_skills": [
+        "Node.js",
+        "Python",
+        "TypeScript",
+        "Docker",
+        "Authentication",
+        "Testing"
+      ],
+      "project_keywords": [
+        "full-stack",
+        "fullstack",
+        "web",
+        "app",
+        "api",
+        "database",
+        "react",
+        "node",
+        "portal",
+        "platform",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "computer science",
+        "it",
+        "ai",
+        "bca",
+        "b.sc computers"
+      ],
+      "aliases": {
+        "js": "JavaScript",
+        "reactjs": "React",
+        "nodejs": "Node.js",
+        "node": "Node.js",
+        "express": "Node.js",
+        "github": "Git",
+        "mysql": "SQL",
+        "postgresql": "SQL",
+        "sqlite": "SQL",
+        "rest api": "REST APIs",
+        "ts": "TypeScript",
+        "jwt": "Authentication",
+        "pytest": "Testing"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "JavaScript",
+          "topic": "Full-stack JavaScript & HTTP fundamentals",
+          "milestone": "Trace a request lifecycle from browser form to API and DB."
+        },
+        {
+          "skill": "React",
+          "topic": "React UI architecture & routing",
+          "milestone": "Build a multi-page frontend with forms and error UI."
+        },
+        {
+          "skill": "REST APIs",
+          "topic": "API design & relational database integration",
+          "milestone": "Create CRUD endpoints persisted to SQLite/PostgreSQL."
+        },
+        {
+          "skill": "Authentication",
+          "topic": "Auth & protected user records",
+          "milestone": "Implement login and user-scoped data routes."
+        },
+        {
+          "skill": "Testing",
+          "topic": "API & UI automated tests",
+          "milestone": "Cover critical flows with automated tests."
+        },
+        {
+          "skill": "Docker",
+          "topic": "Deployment & Docker basics",
+          "milestone": "Deploy full-stack app with documented `.env.example`."
+        }
+      ]
+    },
+    {
+      "name": "Web Developer",
+      "domain": "degree",
+      "requires_coding": true,
+      "description": "Builds clean, mobile-friendly websites and dynamic web apps for businesses and teams.",
+      "core_skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Responsive Design",
+        "Git",
+        "REST APIs"
+      ],
+      "nice_to_have_skills": [
+        "React",
+        "Tailwind CSS",
+        "SQL",
+        "WordPress",
+        "SEO Basics"
+      ],
+      "project_keywords": [
+        "web",
+        "website",
+        "html",
+        "css",
+        "javascript",
+        "portfolio",
+        "frontend",
+        "site",
+        "internship",
+        "project"
+      ],
+      "branches": [
+        "bca",
+        "b.sc computers",
+        "cse",
+        "it"
+      ],
+      "aliases": {
+        "js": "JavaScript",
+        "html5": "HTML",
+        "css3": "CSS",
+        "github": "Git",
+        "rest api": "REST APIs",
+        "seo": "SEO Basics"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "HTML",
+          "topic": "Semantic HTML5 & accessibility basics",
+          "milestone": "Build a structured multi-section portfolio page."
+        },
+        {
+          "skill": "CSS",
+          "topic": "Flexbox, CSS Grid & Responsive Design",
+          "milestone": "Make your portfolio adapt smoothly from mobile to desktop."
+        },
+        {
+          "skill": "JavaScript",
+          "topic": "DOM manipulation, events & form validation",
+          "milestone": "Add interactive filtering and client-side validation."
+        },
+        {
+          "skill": "REST APIs",
+          "topic": "Fetching external JSON data with fetch()",
+          "milestone": "Integrate 1 public API with loading and error states."
+        },
+        {
+          "skill": "Git",
+          "topic": "Git, GitHub & live hosting (Netlify/Vercel)",
+          "milestone": "Deploy your live site and link it in your resume."
+        },
+        {
+          "skill": "React",
+          "topic": "Intro to React reusable components",
+          "milestone": "Convert one section into React components."
+        }
+      ]
+    },
+    {
+      "name": "Data Analyst",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Transforms raw datasets into insights, dashboards, and business decisions.",
+      "core_skills": [
+        "SQL",
+        "Python",
+        "Excel",
+        "Data Visualization",
+        "Statistics",
+        "Pandas"
+      ],
+      "nice_to_have_skills": [
+        "Power BI",
+        "Tableau",
+        "Git",
+        "Data Cleaning",
+        "A/B Testing"
+      ],
+      "project_keywords": [
+        "data",
+        "analysis",
+        "dashboard",
+        "visualization",
+        "sql",
+        "pandas",
+        "excel",
+        "report",
+        "analytics",
+        "chart",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "it",
+        "ai",
+        "bca",
+        "b.sc computers",
+        "b.com",
+        "data science"
+      ],
+      "aliases": {
+        "ms excel": "Excel",
+        "spreadsheets": "Excel",
+        "powerbi": "Power BI",
+        "matplotlib": "Data Visualization",
+        "seaborn": "Data Visualization",
+        "mysql": "SQL",
+        "postgresql": "SQL",
+        "numpy": "Pandas",
+        "github": "Git"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "SQL",
+          "topic": "Analytical SQL (GROUP BY, CTEs, window functions)",
+          "milestone": "Answer 10 business questions on a sample dataset using SQL."
+        },
+        {
+          "skill": "Pandas",
+          "topic": "Python data cleaning with Pandas",
+          "milestone": "Clean a messy CSV handling nulls, duplicates, and outliers."
+        },
+        {
+          "skill": "Statistics",
+          "topic": "Descriptive statistics & hypothesis testing",
+          "milestone": "Write a summary report interpreting distributions."
+        },
+        {
+          "skill": "Data Visualization",
+          "topic": "Dashboards (Power BI / Tableau / Matplotlib)",
+          "milestone": "Publish 1 dashboard highlighting 3 actionable findings."
+        },
+        {
+          "skill": "Excel",
+          "topic": "PivotTables, lookups & KPI sheets",
+          "milestone": "Build a clean executive KPI workbook."
+        },
+        {
+          "skill": "Git",
+          "topic": "Case-study portfolio on GitHub",
+          "milestone": "Publish notebook + findings README with quantified impact."
+        }
+      ]
+    },
+    {
+      "name": "Machine Learning Engineer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Builds, evaluates, and deploys predictive ML models into reliable systems.",
+      "core_skills": [
+        "Python",
+        "Machine Learning",
+        "Pandas",
+        "Statistics",
+        "SQL",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "Scikit-learn",
+        "PyTorch",
+        "Deep Learning",
+        "Docker",
+        "FastAPI",
+        "NLP"
+      ],
+      "project_keywords": [
+        "ml",
+        "machine learning",
+        "model",
+        "prediction",
+        "classification",
+        "neural",
+        "nlp",
+        "cv",
+        "dataset",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "it",
+        "ai",
+        "data science"
+      ],
+      "aliases": {
+        "ml": "Machine Learning",
+        "sklearn": "Scikit-learn",
+        "tensorflow": "Deep Learning",
+        "keras": "Deep Learning",
+        "torch": "PyTorch",
+        "numpy": "Pandas",
+        "github": "Git"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Python",
+          "topic": "Feature engineering with Pandas",
+          "milestone": "Build a reproducible preprocessing pipeline."
+        },
+        {
+          "skill": "Machine Learning",
+          "topic": "Supervised ML & evaluation (Scikit-learn)",
+          "milestone": "Compare 3 models with cross-validation and F1/RMSE."
+        },
+        {
+          "skill": "Statistics",
+          "topic": "Error analysis & leakage prevention",
+          "milestone": "Document confusion matrix and error slices."
+        },
+        {
+          "skill": "PyTorch",
+          "topic": "Neural network basics with PyTorch",
+          "milestone": "Train a small classifier on a benchmark dataset."
+        },
+        {
+          "skill": "FastAPI",
+          "topic": "Serving models via FastAPI endpoint",
+          "milestone": "Wrap your model behind Pydantic input validation."
+        },
+        {
+          "skill": "Docker",
+          "topic": "Containerizing & sharing ML project",
+          "milestone": "Publish reproducible code, metrics & Dockerfile."
+        }
+      ]
+    },
+    {
+      "name": "DevOps Engineer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Automates infrastructure, CI/CD pipelines, containers, and cloud reliability.",
+      "core_skills": [
+        "Linux",
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Cloud",
+        "Networking"
+      ],
+      "nice_to_have_skills": [
+        "Kubernetes",
+        "Terraform",
+        "Python",
+        "Bash",
+        "Monitoring",
+        "AWS"
+      ],
+      "project_keywords": [
+        "deploy",
+        "docker",
+        "cloud",
+        "aws",
+        "azure",
+        "gcp",
+        "ci/cd",
+        "pipeline",
+        "linux",
+        "kubernetes",
+        "automation",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "it",
+        "ai",
+        "ece"
+      ],
+      "aliases": {
+        "aws": "Cloud",
+        "azure": "Cloud",
+        "gcp": "Cloud",
+        "github actions": "CI/CD",
+        "jenkins": "CI/CD",
+        "k8s": "Kubernetes",
+        "shell": "Bash",
+        "github": "Git"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Linux",
+          "topic": "Linux admin, SSH, permissions & Bash",
+          "milestone": "Write a Bash script for log/health checks."
+        },
+        {
+          "skill": "Networking",
+          "topic": "HTTP, DNS, TLS, ports & firewalls",
+          "milestone": "Diagram and test a reverse-proxied local service."
+        },
+        {
+          "skill": "Docker",
+          "topic": "Containers, Dockerfiles & Compose",
+          "milestone": "Containerize a multi-service app with healthchecks."
+        },
+        {
+          "skill": "CI/CD",
+          "topic": "GitHub Actions automated CI pipeline",
+          "milestone": "Add lint, test, and build checks on push."
+        },
+        {
+          "skill": "Cloud",
+          "topic": "Core cloud services & least-privilege IAM",
+          "milestone": "Deploy your container cleanly on a free cloud tier."
+        },
+        {
+          "skill": "Terraform",
+          "topic": "IaC & basic monitoring",
+          "milestone": "Write starter Terraform config for core resources."
+        }
+      ]
+    },
+    {
+      "name": "Cybersecurity Analyst",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Assesses threats, hardens systems, investigates logs, and secures web applications.",
+      "core_skills": [
+        "Networking",
+        "Linux",
+        "Security Fundamentals",
+        "OWASP",
+        "Log Analysis",
+        "Git"
+      ],
+      "nice_to_have_skills": [
+        "SIEM",
+        "Wireshark",
+        "Cryptography",
+        "Python",
+        "Cloud Security",
+        "Bash"
+      ],
+      "project_keywords": [
+        "security",
+        "cyber",
+        "owasp",
+        "network",
+        "ctf",
+        "vulnerability",
+        "siem",
+        "log",
+        "wireshark",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "it",
+        "ai",
+        "ece"
+      ],
+      "aliases": {
+        "owasp top 10": "OWASP",
+        "packet analysis": "Wireshark",
+        "splunk": "SIEM",
+        "elk": "SIEM",
+        "encryption": "Cryptography",
+        "github": "Git"
+      },
+      "license_requirements": [
+        {
+          "name": "CompTIA Security+ / CEH (optional certifications)",
+          "required": false,
+          "note": "Recognized entry-level security credentials — verify current exam details with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Networking",
+          "topic": "TCP/IP, DNS, HTTP & Wireshark PCAPs",
+          "milestone": "Analyze a sample PCAP identifying normal vs. suspicious packets."
+        },
+        {
+          "skill": "Linux",
+          "topic": "Linux hardening & log triage",
+          "milestone": "Document steps to detect repeated failed SSH logins."
+        },
+        {
+          "skill": "OWASP",
+          "topic": "OWASP Top 10 vulnerabilities & fixes",
+          "milestone": "Write remediation notes for 5 legal sandbox labs."
+        },
+        {
+          "skill": "Cryptography",
+          "topic": "Hashing, TLS & key management",
+          "milestone": "Audit password hashing and TLS settings on a demo app."
+        },
+        {
+          "skill": "SIEM",
+          "topic": "SIEM dashboards & incident playbooks",
+          "milestone": "Draft 1 concise incident-response writeup."
+        },
+        {
+          "skill": "Git",
+          "topic": "Security writeups portfolio",
+          "milestone": "Publish 3 structured CTF/lab writeups."
+        }
+      ]
+    },
+    {
+      "name": "QA Tester",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Plans test cases, executes manual and automated checks, and tracks defects to ship reliable software.",
+      "core_skills": [
+        "Manual Testing",
+        "Test Case Design",
+        "Bug Reporting",
+        "SDLC / STLC",
+        "API Testing",
+        "SQL"
+      ],
+      "nice_to_have_skills": [
+        "Selenium",
+        "Playwright",
+        "Postman",
+        "Jira",
+        "Regression Testing",
+        "Git"
+      ],
+      "project_keywords": [
+        "test",
+        "testing",
+        "qa",
+        "bug",
+        "selenium",
+        "postman",
+        "jira",
+        "quality",
+        "automation",
+        "internship"
+      ],
+      "branches": [
+        "cse",
+        "it",
+        "ai",
+        "bca",
+        "b.sc computers"
+      ],
+      "aliases": {
+        "sdlc": "SDLC / STLC",
+        "stlc": "SDLC / STLC",
+        "postman": "API Testing",
+        "defect tracking": "Bug Reporting",
+        "github": "Git"
+      },
+      "license_requirements": [
+        {
+          "name": "ISTQB Foundation Level (optional)",
+          "required": false,
+          "note": "Widely recognized software QA certification — verify with the official body (ISTQB)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "SDLC / STLC",
+          "topic": "Testing lifecycle, severity vs. priority",
+          "milestone": "Create a 1-page test plan for a student web app."
+        },
+        {
+          "skill": "Test Case Design",
+          "topic": "Boundary value, equivalence & edge cases",
+          "milestone": "Write 20 clear test cases covering positive/negative paths."
+        },
+        {
+          "skill": "Bug Reporting",
+          "topic": "Actionable bug reports (steps, logs, expected)",
+          "milestone": "Log 5 realistic bug reports with reproduction steps."
+        },
+        {
+          "skill": "API Testing",
+          "topic": "API testing with Postman collections",
+          "milestone": "Build a Postman collection validating status codes & JSON."
+        },
+        {
+          "skill": "SQL",
+          "topic": "SQL verification checks for data bugs",
+          "milestone": "Write 8 SELECT/JOIN queries checking DB state after UI actions."
+        },
+        {
+          "skill": "Selenium",
+          "topic": "Starter UI automation (Selenium/Playwright)",
+          "milestone": "Automate 2 core end-to-end user flows."
+        }
+      ]
+    },
+    {
+      "name": "Embedded Systems Engineer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Develops firmware and hardware-software interfaces for microcontrollers and real-time systems.",
+      "core_skills": [
+        "Embedded C",
+        "Microcontrollers",
+        "UART / SPI / I2C",
+        "Digital Electronics",
+        "Circuit Debugging",
+        "RTOS"
+      ],
+      "nice_to_have_skills": [
+        "STM32 / ARM",
+        "Arduino / ESP32",
+        "Oscilloscope",
+        "PCB Basics",
+        "Git"
+      ],
+      "project_keywords": [
+        "embedded",
+        "microcontroller",
+        "arduino",
+        "esp32",
+        "stm32",
+        "sensor",
+        "firmware",
+        "circuit",
+        "lab",
+        "hardware",
+        "internship"
+      ],
+      "branches": [
+        "ece",
+        "eee",
+        "electronics"
+      ],
+      "aliases": {
+        "c": "Embedded C",
+        "arm": "STM32 / ARM",
+        "stm32": "STM32 / ARM",
+        "uart": "UART / SPI / I2C",
+        "spi": "UART / SPI / I2C",
+        "i2c": "UART / SPI / I2C",
+        "arduino": "Arduino / ESP32",
+        "esp32": "Arduino / ESP32",
+        "freertos": "RTOS"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Embedded C",
+          "topic": "Pointers, bit manipulation & volatile registers",
+          "milestone": "Write register-level bit-toggle exercises in Embedded C."
+        },
+        {
+          "skill": "Microcontrollers",
+          "topic": "GPIO, timers, PWM & interrupts",
+          "milestone": "Build an interrupt-driven LED/motor control demo."
+        },
+        {
+          "skill": "UART / SPI / I2C",
+          "topic": "Serial protocols & sensor interfacing",
+          "milestone": "Interface a temperature sensor via I2C and log via UART."
+        },
+        {
+          "skill": "Circuit Debugging",
+          "topic": "Multimeter, logic analyzer & oscilloscope",
+          "milestone": "Document debugging steps for 1 noisy signal issue."
+        },
+        {
+          "skill": "RTOS",
+          "topic": "FreeRTOS tasks, queues & mutexes",
+          "milestone": "Run 2 periodic tasks communicating over a queue."
+        },
+        {
+          "skill": "PCB Basics",
+          "topic": "Schematic capture & documentation",
+          "milestone": "Publish wiring diagram, BOM & firmware README."
+        }
+      ]
+    },
+    {
+      "name": "VLSI Engineer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Designs, verifies, and optimizes digital integrated circuits using HDLs and EDA tools.",
+      "core_skills": [
+        "Digital Electronics",
+        "Verilog",
+        "RTL Design",
+        "FSM",
+        "CMOS Basics",
+        "Timing Analysis"
+      ],
+      "nice_to_have_skills": [
+        "SystemVerilog",
+        "UVM",
+        "FPGA",
+        "Vivado / ModelSim",
+        "Python / TCL"
+      ],
+      "project_keywords": [
+        "vlsi",
+        "verilog",
+        "rtl",
+        "fpga",
+        "cmos",
+        "vivado",
+        "circuit",
+        "asic",
+        "lab",
+        "simulation",
+        "internship"
+      ],
+      "branches": [
+        "ece",
+        "eee",
+        "electronics"
+      ],
+      "aliases": {
+        "hdl": "Verilog",
+        "vhdl": "Verilog",
+        "sta": "Timing Analysis",
+        "static timing analysis": "Timing Analysis",
+        "vivado": "Vivado / ModelSim",
+        "modelsim": "Vivado / ModelSim",
+        "tcl": "Python / TCL"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Digital Electronics",
+          "topic": "Combinational, sequential logic & K-maps",
+          "milestone": "Design and verify an ALU block on paper & simulation."
+        },
+        {
+          "skill": "Verilog",
+          "topic": "Synthesizable Verilog coding & testbenches",
+          "milestone": "Simulate a 4-bit counter and FIFO with waveform checks."
+        },
+        {
+          "skill": "FSM",
+          "topic": "Mealy/Moore FSM design",
+          "milestone": "Implement a traffic-light or UART receiver FSM."
+        },
+        {
+          "skill": "Timing Analysis",
+          "topic": "Setup/hold timing, slack & clock skew",
+          "milestone": "Solve 5 static timing analysis path exercises."
+        },
+        {
+          "skill": "CMOS Basics",
+          "topic": "CMOS inverters, power & delay trade-offs",
+          "milestone": "Summarize dynamic vs. static power reduction techniques."
+        },
+        {
+          "skill": "FPGA",
+          "topic": "FPGA synthesis & Vivado workflow",
+          "milestone": "Document synthesis resource report for 1 RTL module."
+        }
+      ]
+    },
+    {
+      "name": "IoT Engineer",
+      "domain": "engineering",
+      "requires_coding": true,
+      "description": "Connects embedded sensors and edge devices securely to cloud dashboards and APIs.",
+      "core_skills": [
+        "Microcontrollers",
+        "Sensors & Actuators",
+        "MQTT / HTTP",
+        "Networking",
+        "Embedded C",
+        "Cloud Basics"
+      ],
+      "nice_to_have_skills": [
+        "ESP32 / Raspberry Pi",
+        "Python",
+        "Node-RED",
+        "IoT Security",
+        "Data Dashboards"
+      ],
+      "project_keywords": [
+        "iot",
+        "esp32",
+        "raspberry",
+        "sensor",
+        "mqtt",
+        "smart",
+        "automation",
+        "cloud",
+        "lab",
+        "internship",
+        "hardware"
+      ],
+      "branches": [
+        "ece",
+        "eee",
+        "cse",
+        "it"
+      ],
+      "aliases": {
+        "mqtt": "MQTT / HTTP",
+        "esp32": "ESP32 / Raspberry Pi",
+        "raspberry pi": "ESP32 / Raspberry Pi",
+        "arduino": "Microcontrollers"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Sensors & Actuators",
+          "topic": "Reading analog/digital sensors reliably",
+          "milestone": "Calibrate and log 2 environmental sensors."
+        },
+        {
+          "skill": "Microcontrollers",
+          "topic": "Wi-Fi connectivity on ESP32/NodeMCU",
+          "milestone": "Connect device reliably with reconnect logic."
+        },
+        {
+          "skill": "MQTT / HTTP",
+          "topic": "MQTT publish/subscribe & payloads",
+          "milestone": "Stream sensor telemetry to a local/cloud MQTT broker."
+        },
+        {
+          "skill": "Cloud Basics",
+          "topic": "Storing & visualizing live IoT feeds",
+          "milestone": "Display live readings on a clean dashboard."
+        },
+        {
+          "skill": "IoT Security",
+          "topic": "TLS, device tokens & OTA updates",
+          "milestone": "Move hardcoded Wi-Fi/API secrets out of source code."
+        },
+        {
+          "skill": "Networking",
+          "topic": "End-to-end architecture documentation",
+          "milestone": "Draw a block diagram covering device, protocol & cloud."
+        }
+      ]
+    },
+    {
+      "name": "Network Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Configures, monitors, and troubleshoots LAN/WAN routing, switching, and network security.",
+      "core_skills": [
+        "TCP/IP",
+        "Subnetting",
+        "Routing & Switching",
+        "DNS / DHCP",
+        "Firewalls",
+        "Network Troubleshooting"
+      ],
+      "nice_to_have_skills": [
+        "Cisco Packet Tracer",
+        "VLAN",
+        "VPN",
+        "Wireshark",
+        "Linux",
+        "BGP / OSPF"
+      ],
+      "project_keywords": [
+        "network",
+        "cisco",
+        "router",
+        "switch",
+        "vlan",
+        "tcp",
+        "firewall",
+        "lan",
+        "wan",
+        "lab",
+        "internship"
+      ],
+      "branches": [
+        "ece",
+        "cse",
+        "it",
+        "eee"
+      ],
+      "aliases": {
+        "ip addressing": "Subnetting",
+        "ospf": "BGP / OSPF",
+        "bgp": "BGP / OSPF",
+        "packet tracer": "Cisco Packet Tracer",
+        "dns": "DNS / DHCP",
+        "dhcp": "DNS / DHCP"
+      },
+      "license_requirements": [
+        {
+          "name": "Cisco CCNA (optional certification)",
+          "required": false,
+          "note": "Industry-standard networking credential — verify exam details with the official body (Cisco)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "TCP/IP",
+          "topic": "OSI model, TCP/UDP & packet flow",
+          "milestone": "Trace HTTP/DNS packets end-to-end in Wireshark."
+        },
+        {
+          "skill": "Subnetting",
+          "topic": "IPv4 CIDR & VLSM subnetting practice",
+          "milestone": "Solve 15 subnetting problems quickly and accurately."
+        },
+        {
+          "skill": "Routing & Switching",
+          "topic": "VLANs, trunking, static routes & OSPF",
+          "milestone": "Build a 3-subnet topology in Cisco Packet Tracer."
+        },
+        {
+          "skill": "DNS / DHCP",
+          "topic": "DHCP pools, NAT & DNS resolution",
+          "milestone": "Verify end-host leases and NAT translation logs."
+        },
+        {
+          "skill": "Firewalls",
+          "topic": "ACLs, VPNs & basic perimeter hardening",
+          "milestone": "Write 5 ACL rules restricting unwanted traffic."
+        },
+        {
+          "skill": "Network Troubleshooting",
+          "topic": "ping, traceroute, netstat & outage playbooks",
+          "milestone": "Document a step-by-step triage checklist."
+        }
+      ]
+    },
+    {
+      "name": "Power Systems Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Plans, analyzes, and protects electrical power generation, transmission, and distribution networks.",
+      "core_skills": [
+        "Power Generation & Distribution",
+        "Load Flow Analysis",
+        "Protection & Switchgear",
+        "Transformers & Machines",
+        "Single-Line Diagrams",
+        "Electrical Safety"
+      ],
+      "nice_to_have_skills": [
+        "ETAP / MATLAB",
+        "Substations",
+        "Solar / Renewables",
+        "Power Quality",
+        "IS / IEC Standards"
+      ],
+      "project_keywords": [
+        "power",
+        "substation",
+        "transformer",
+        "solar",
+        "grid",
+        "etap",
+        "matlab",
+        "protection",
+        "switchgear",
+        "lab",
+        "internship",
+        "training"
+      ],
+      "branches": [
+        "eee",
+        "electrical"
+      ],
+      "aliases": {
+        "etap": "ETAP / MATLAB",
+        "matlab": "ETAP / MATLAB",
+        "sld": "Single-Line Diagrams",
+        "renewable": "Solar / Renewables",
+        "protection": "Protection & Switchgear"
+      },
+      "license_requirements": [
+        {
+          "name": "Electrical Supervisor / Licensing Board (for field/site authority)",
+          "required": false,
+          "note": "Varies by state and voltage level — verify with the official body (State Electrical Inspectorate / CEA)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Transformers & Machines",
+          "topic": "Transformers, induction motors & loss analysis",
+          "milestone": "Summarize efficiency & protection checks for a distribution transformer."
+        },
+        {
+          "skill": "Single-Line Diagrams",
+          "topic": "Reading & drafting substation SLDs",
+          "milestone": "Create 1 neat SLD showing breaker, CT/PT & busbar layout."
+        },
+        {
+          "skill": "Protection & Switchgear",
+          "topic": "Relays, circuit breakers & fault calculations",
+          "milestone": "Solve 5 per-unit short-circuit fault exercises."
+        },
+        {
+          "skill": "Load Flow Analysis",
+          "topic": "Power factor correction & load flow basics",
+          "milestone": "Calculate capacitor-bank sizing for a sample plant load."
+        },
+        {
+          "skill": "ETAP / MATLAB",
+          "topic": "Simulation intro (ETAP / MATLAB Simulink)",
+          "milestone": "Document 1 load-flow or solar-inverter simulation result."
+        },
+        {
+          "skill": "Electrical Safety",
+          "topic": "Earthing, LOTO & IS/IEC safety codes",
+          "milestone": "Draft a substation safety & earthing checklist."
+        }
+      ]
+    },
+    {
+      "name": "PLC / SCADA Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Programs and commissions industrial automation controllers, HMIs, and SCADA monitoring panels.",
+      "core_skills": [
+        "PLC Programming",
+        "Ladder Logic",
+        "SCADA / HMI",
+        "Sensors & Actuators",
+        "Industrial Control Panels",
+        "Electrical Wiring"
+      ],
+      "nice_to_have_skills": [
+        "Modbus / Profibus",
+        "VFD Drives",
+        "PID Control",
+        "Siemens / Allen-Bradley",
+        "Troubleshooting"
+      ],
+      "project_keywords": [
+        "plc",
+        "scada",
+        "hmi",
+        "ladder",
+        "automation",
+        "vfd",
+        "control",
+        "panel",
+        "industrial",
+        "training",
+        "internship",
+        "lab"
+      ],
+      "branches": [
+        "eee",
+        "ece",
+        "electrical",
+        "mechanical"
+      ],
+      "aliases": {
+        "plc": "PLC Programming",
+        "scada": "SCADA / HMI",
+        "hmi": "SCADA / HMI",
+        "modbus": "Modbus / Profibus",
+        "vfd": "VFD Drives",
+        "siemens": "Siemens / Allen-Bradley"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Ladder Logic",
+          "topic": "Ladder logic fundamentals (NO/NC, latches, timers)",
+          "milestone": "Design a DOL and Star-Delta starter in ladder logic."
+        },
+        {
+          "skill": "PLC Programming",
+          "topic": "Counters, comparators & analog scaling",
+          "milestone": "Create a tank-level automation sequence with alarms."
+        },
+        {
+          "skill": "SCADA / HMI",
+          "topic": "HMI screens, trends, alarms & tag mapping",
+          "milestone": "Sketch 1 clean operator screen showing pump & level status."
+        },
+        {
+          "skill": "VFD Drives",
+          "topic": "VFD wiring, speed control & motor protection",
+          "milestone": "Document key VFD parameters for ramp-up/down safety."
+        },
+        {
+          "skill": "Modbus / Profibus",
+          "topic": "Industrial communication protocols basics",
+          "milestone": "Diagram master-slave wiring for Modbus RTU/TCP."
+        },
+        {
+          "skill": "Troubleshooting",
+          "topic": "I/O testing, control-panel checks & documentation",
+          "milestone": "Prepare a panel commissioning I/O checklist."
+        }
+      ]
+    },
+    {
+      "name": "Electrical Design Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Prepares electrical layouts, load schedules, cable sizing, earthing designs, and BOMs for buildings and plants.",
+      "core_skills": [
+        "AutoCAD Electrical",
+        "Load Calculation",
+        "Cable Sizing",
+        "Single-Line Diagrams",
+        "Earthing & Lightning Protection",
+        "Lighting Design"
+      ],
+      "nice_to_have_skills": [
+        "BOQ Preparation",
+        "IS / IEC Codes",
+        "Revit MEP",
+        "Panel Scheduling",
+        "DIALux"
+      ],
+      "project_keywords": [
+        "electrical",
+        "design",
+        "autocad",
+        "load",
+        "cable",
+        "sld",
+        "lighting",
+        "panel",
+        "boq",
+        "internship",
+        "training",
+        "lab"
+      ],
+      "branches": [
+        "eee",
+        "electrical"
+      ],
+      "aliases": {
+        "autocad": "AutoCAD Electrical",
+        "sld": "Single-Line Diagrams",
+        "boq": "BOQ Preparation",
+        "earthing": "Earthing & Lightning Protection",
+        "dialux": "DIALux"
+      },
+      "license_requirements": [
+        {
+          "name": "IS / NBC Electrical Standards (India)",
+          "required": false,
+          "note": "Reference standards for safe electrical design — verify with the official body (BIS / CEA)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Load Calculation",
+          "topic": "Connected load, demand factor & diversity",
+          "milestone": "Prepare a load schedule spreadsheet for a small 2-floor building."
+        },
+        {
+          "skill": "Cable Sizing",
+          "topic": "Cable sizing, voltage drop & breaker selection",
+          "milestone": "Size cables and MCB/MCCB ratings for 5 sample circuits."
+        },
+        {
+          "skill": "Single-Line Diagrams",
+          "topic": "Distribution boards & SLD drafting",
+          "milestone": "Draw 1 clean MDB/DB single-line diagram."
+        },
+        {
+          "skill": "AutoCAD Electrical",
+          "topic": "Drafting layers, symbols & title blocks",
+          "milestone": "Create 1 socket/lighting layout sheet in AutoCAD."
+        },
+        {
+          "skill": "Earthing & Lightning Protection",
+          "topic": "Earthing pits & surge protection basics",
+          "milestone": "Summarize soil-resistivity & earthing calculation rules."
+        },
+        {
+          "skill": "BOQ Preparation",
+          "topic": "Quantity takeoff & BOM sheet",
+          "milestone": "Prepare a structured electrical BOQ from your layout."
+        }
+      ]
+    },
+    {
+      "name": "CAD Design Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Creates 2D engineering drawings and 3D mechanical models with GD&T ready for manufacturing.",
+      "core_skills": [
+        "AutoCAD",
+        "SolidWorks / CATIA",
+        "GD&T",
+        "Engineering Drawing",
+        "3D Modeling",
+        "Material Selection"
+      ],
+      "nice_to_have_skills": [
+        "ANSYS / FEA",
+        "Sheet Metal",
+        "Assembly Constraints",
+        "BOM",
+        "DFM / DFA"
+      ],
+      "project_keywords": [
+        "cad",
+        "solidworks",
+        "catia",
+        "autocad",
+        "3d",
+        "modeling",
+        "design",
+        "ansys",
+        "fea",
+        "assembly",
+        "internship",
+        "lab"
+      ],
+      "branches": [
+        "mechanical",
+        "automobile",
+        "production"
+      ],
+      "aliases": {
+        "solidworks": "SolidWorks / CATIA",
+        "catia": "SolidWorks / CATIA",
+        "creo": "SolidWorks / CATIA",
+        "ansys": "ANSYS / FEA",
+        "fea": "ANSYS / FEA",
+        "gd&t": "GD&T",
+        "dfm": "DFM / DFA"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Engineering Drawing",
+          "topic": "Orthographic projection, section views & tolerances",
+          "milestone": "Produce 2 properly dimensioned manufacturing drawings."
+        },
+        {
+          "skill": "SolidWorks / CATIA",
+          "topic": "Part modeling, constraints & assemblies",
+          "milestone": "Model a 5-part mechanical assembly with mates & exploded view."
+        },
+        {
+          "skill": "GD&T",
+          "topic": "GD&T symbols, datums & fits/clearances",
+          "milestone": "Annotate 1 shaft-and-bearing housing drawing with GD&T."
+        },
+        {
+          "skill": "Material Selection",
+          "topic": "Metals, polymers & manufacturing trade-offs",
+          "milestone": "Create a comparison sheet for 5 common engineering materials."
+        },
+        {
+          "skill": "ANSYS / FEA",
+          "topic": "Basic static stress & factor-of-safety checks",
+          "milestone": "Document 1 simple bracket stress simulation result."
+        },
+        {
+          "skill": "BOM",
+          "topic": "DFM checks & portfolio PDF presentation",
+          "milestone": "Compile 3 clean CAD screenshots + drawings into a portfolio."
+        }
+      ]
+    },
+    {
+      "name": "Production Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Optimizes manufacturing workflows, machine utilization, line balancing, safety, and daily output.",
+      "core_skills": [
+        "Manufacturing Processes",
+        "Production Planning",
+        "Lean / 5S",
+        "Process Optimization",
+        "Safety Standards",
+        "Quality Inspection"
+      ],
+      "nice_to_have_skills": [
+        "Kaizen",
+        "ERP / SAP Basics",
+        "Time & Motion Study",
+        "Inventory Control",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "production",
+        "manufacturing",
+        "lean",
+        "5s",
+        "plant",
+        "machining",
+        "welding",
+        "casting",
+        "internship",
+        "training",
+        "workshop"
+      ],
+      "branches": [
+        "mechanical",
+        "production",
+        "industrial"
+      ],
+      "aliases": {
+        "5s": "Lean / 5S",
+        "lean": "Lean / 5S",
+        "ppc": "Production Planning",
+        "sap": "ERP / SAP Basics"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Manufacturing Processes",
+          "topic": "Machining, casting, welding & sheet-metal basics",
+          "milestone": "Write a 1-page process plan for manufacturing 1 simple bracket."
+        },
+        {
+          "skill": "Lean / 5S",
+          "topic": "5S workplace, waste elimination (TIMWOOD) & Kaizen",
+          "milestone": "Identify 5 waste reduction opportunities in a workshop layout."
+        },
+        {
+          "skill": "Production Planning",
+          "topic": "Cycle time, takt time & line balancing",
+          "milestone": "Calculate takt time and bottleneck for a sample 4-station line."
+        },
+        {
+          "skill": "Quality Inspection",
+          "topic": "Vernier, micrometer & in-process checks",
+          "milestone": "Create a mock dimensional inspection checklist."
+        },
+        {
+          "skill": "MS Excel",
+          "topic": "OEE (Overall Equipment Effectiveness) tracking",
+          "milestone": "Build an Excel OEE tracker with Availability/Performance/Quality."
+        },
+        {
+          "skill": "Safety Standards",
+          "topic": "PPE, machine guarding & shop-floor reporting",
+          "milestone": "Summarize key plant safety SOPs from your training."
+        }
+      ]
+    },
+    {
+      "name": "Quality Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Maintains product quality using SPC, root-cause analysis, metrology, and ISO quality standards.",
+      "core_skills": [
+        "Quality Control",
+        "ISO 9001",
+        "Root Cause Analysis",
+        "SPC",
+        "Metrology / Gauges",
+        "CAPA"
+      ],
+      "nice_to_have_skills": [
+        "Six Sigma",
+        "FMEA",
+        "PPAP",
+        "MSA",
+        "7 QC Tools",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "quality",
+        "qc",
+        "qa",
+        "iso",
+        "six sigma",
+        "fmea",
+        "spc",
+        "inspection",
+        "audit",
+        "internship",
+        "training",
+        "lab"
+      ],
+      "branches": [
+        "mechanical",
+        "production",
+        "ece",
+        "eee",
+        "civil"
+      ],
+      "aliases": {
+        "spc": "SPC",
+        "rca": "Root Cause Analysis",
+        "7 qc tools": "7 QC Tools",
+        "iso": "ISO 9001",
+        "iatf": "ISO 9001"
+      },
+      "license_requirements": [
+        {
+          "name": "Six Sigma Green Belt / ISO 9001 Auditor (optional)",
+          "required": false,
+          "note": "Verify accreditation and exam criteria with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "7 QC Tools",
+          "topic": "Pareto, Fishbone, Check Sheet & Control Charts",
+          "milestone": "Build a Pareto chart and Fishbone diagram for sample defect data."
+        },
+        {
+          "skill": "Root Cause Analysis",
+          "topic": "5-Why, 8D report & CAPA workflow",
+          "milestone": "Complete 1 mock 8D problem-solving report."
+        },
+        {
+          "skill": "SPC",
+          "topic": "Process capability (Cp, Cpk) & X-bar/R charts",
+          "milestone": "Compute Cp/Cpk in Excel from sample dimensional measurements."
+        },
+        {
+          "skill": "ISO 9001",
+          "topic": "QMS documentation, audits & non-conformance",
+          "milestone": "Summarize the key clauses of ISO 9001:2015."
+        },
+        {
+          "skill": "FMEA",
+          "topic": "PFMEA, severity/occurrence/detection & RPN",
+          "milestone": "Create a 5-row mock PFMEA for a machining step."
+        },
+        {
+          "skill": "Metrology / Gauges",
+          "topic": "Calibration, vernier/micrometer & MSA basics",
+          "milestone": "Write a calibration control log template."
+        }
+      ]
+    },
+    {
+      "name": "Automobile Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Designs, tests, and maintains automotive powertrains, chassis, EV subsystems, and vehicle quality.",
+      "core_skills": [
+        "IC Engines / EV Basics",
+        "Vehicle Dynamics",
+        "CAD Modeling",
+        "Diagnostics & Testing",
+        "Automotive Systems",
+        "Safety Standards"
+      ],
+      "nice_to_have_skills": [
+        "Battery Management (BMS)",
+        "CAN Protocol",
+        "ANSYS",
+        "Manufacturing",
+        "Thermal Systems"
+      ],
+      "project_keywords": [
+        "auto",
+        "automobile",
+        "vehicle",
+        "ev",
+        "engine",
+        "baja",
+        "fsae",
+        "chassis",
+        "brake",
+        "battery",
+        "internship",
+        "workshop"
+      ],
+      "branches": [
+        "mechanical",
+        "automobile"
+      ],
+      "aliases": {
+        "ev": "IC Engines / EV Basics",
+        "bms": "Battery Management (BMS)",
+        "can": "CAN Protocol",
+        "solidworks": "CAD Modeling",
+        "catia": "CAD Modeling"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Automotive Systems",
+          "topic": "Powertrain, transmission, suspension & braking",
+          "milestone": "Diagram power flow from engine/motor to wheels."
+        },
+        {
+          "skill": "IC Engines / EV Basics",
+          "topic": "EV motors, battery packs & range fundamentals",
+          "milestone": "Compare IC vs. EV drivetrain efficiency and components."
+        },
+        {
+          "skill": "Vehicle Dynamics",
+          "topic": "Weight transfer, steering geometry & braking",
+          "milestone": "Calculate basic braking distance & force distribution."
+        },
+        {
+          "skill": "CAD Modeling",
+          "topic": "Chassis/suspension bracket CAD study",
+          "milestone": "Create or refine 1 labeled automotive sub-assembly."
+        },
+        {
+          "skill": "Diagnostics & Testing",
+          "topic": "OBD-II diagnostics, NVH & road-test checks",
+          "milestone": "Build a pre-delivery vehicle inspection checklist."
+        },
+        {
+          "skill": "Safety Standards",
+          "topic": "Crashworthiness, AIS/ARAI norms & testing",
+          "milestone": "Summarize key active vs. passive safety systems."
+        }
+      ]
+    },
+    {
+      "name": "Site Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Supervises on-site construction execution, safety, material quality, labor coordination, and daily progress.",
+      "core_skills": [
+        "Construction Execution",
+        "Drawing Reading",
+        "Surveying / Leveling",
+        "Concrete & Material Quality",
+        "Site Safety",
+        "Daily Progress Reporting"
+      ],
+      "nice_to_have_skills": [
+        "AutoCAD",
+        "BBS (Bar Bending Schedule)",
+        "Billing & Measurement",
+        "MS Excel",
+        "IS Codes"
+      ],
+      "project_keywords": [
+        "site",
+        "construction",
+        "building",
+        "concrete",
+        "survey",
+        "civil",
+        "bbs",
+        "internship",
+        "training",
+        "lab",
+        "road"
+      ],
+      "branches": [
+        "civil"
+      ],
+      "aliases": {
+        "bbs": "BBS (Bar Bending Schedule)",
+        "auto level": "Surveying / Leveling",
+        "total station": "Surveying / Leveling",
+        "dpr": "Daily Progress Reporting",
+        "is 456": "IS Codes"
+      },
+      "license_requirements": [
+        {
+          "name": "IS 456 / NBC Construction Standards (India)",
+          "required": false,
+          "note": "Core structural & site standards — verify updates with the official body (BIS)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Drawing Reading",
+          "topic": "Architectural vs. structural drawings on site",
+          "milestone": "Check column layout, footing sizes & levels on a sample plan."
+        },
+        {
+          "skill": "Concrete & Material Quality",
+          "topic": "Mix grades, slump test, cube test & curing",
+          "milestone": "Create a concrete pour & cube-testing register sheet."
+        },
+        {
+          "skill": "BBS (Bar Bending Schedule)",
+          "topic": "Reading reinforcement & preparing BBS",
+          "milestone": "Calculate steel length & weight for 1 RCC beam or footing."
+        },
+        {
+          "skill": "Surveying / Leveling",
+          "topic": "Auto level, benchmark transfer & total station",
+          "milestone": "Complete a rise-and-fall level book exercise."
+        },
+        {
+          "skill": "Site Safety",
+          "topic": "Scaffolding, excavation safety & PPE compliance",
+          "milestone": "Draft a daily toolbox-talk safety checklist."
+        },
+        {
+          "skill": "Daily Progress Reporting",
+          "topic": "DPR, labor logs & material reconciliation",
+          "milestone": "Build a clean DPR + material consumption Excel template."
+        }
+      ]
+    },
+    {
+      "name": "Structural Design Engineer",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Analyzes and designs safe RCC and steel structures compliant with structural building codes.",
+      "core_skills": [
+        "Structural Analysis",
+        "RCC Design",
+        "Steel Design",
+        "IS Codes",
+        "Load Calculation",
+        "AutoCAD"
+      ],
+      "nice_to_have_skills": [
+        "STAAD.Pro / ETABS",
+        "Geotechnical Basics",
+        "Seismic Design",
+        "BBS",
+        "MS Excel"
+      ],
+      "project_keywords": [
+        "structural",
+        "rcc",
+        "steel",
+        "etabs",
+        "staad",
+        "beam",
+        "column",
+        "bridge",
+        "seismic",
+        "analysis",
+        "design",
+        "lab",
+        "internship"
+      ],
+      "branches": [
+        "civil"
+      ],
+      "aliases": {
+        "staad": "STAAD.Pro / ETABS",
+        "staad.pro": "STAAD.Pro / ETABS",
+        "etabs": "STAAD.Pro / ETABS",
+        "is 456": "IS Codes",
+        "is 800": "IS Codes",
+        "is 1893": "Seismic Design"
+      },
+      "license_requirements": [
+        {
+          "name": "Structural Engineer License (Local Municipal Authority)",
+          "required": false,
+          "note": "Needed to sign off structural drawings — verify eligibility with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Structural Analysis",
+          "topic": "SFD, BMD, deflection & indeterminate beams",
+          "milestone": "Solve 5 beam/frame SFD & BMD analysis problems."
+        },
+        {
+          "skill": "Load Calculation",
+          "topic": "Dead, live, wind & seismic load combinations",
+          "milestone": "Compute factored loads for a G+2 RCC bay."
+        },
+        {
+          "skill": "RCC Design",
+          "topic": "Limit state design of slabs, beams & columns",
+          "milestone": "Design 1 singly reinforced beam manually using IS 456."
+        },
+        {
+          "skill": "Steel Design",
+          "topic": "Connections, tension/compression members",
+          "milestone": "Summarize key checks for a bolted steel truss member."
+        },
+        {
+          "skill": "STAAD.Pro / ETABS",
+          "topic": "3D frame modeling & result interpretation",
+          "milestone": "Document 1 model output showing critical moments/drifts."
+        },
+        {
+          "skill": "AutoCAD",
+          "topic": "Structural detailing & reinforcement notes",
+          "milestone": "Produce a clean beam/column detailing sketch."
+        }
+      ]
+    },
+    {
+      "name": "Quantity Surveyor",
+      "domain": "engineering",
+      "requires_coding": false,
+      "description": "Prepares BOQs, cost estimates, rate analysis, tendering documents, and contractor billing.",
+      "core_skills": [
+        "Quantity Takeoff",
+        "BOQ Preparation",
+        "Cost Estimation",
+        "Rate Analysis",
+        "MS Excel",
+        "Drawing Reading"
+      ],
+      "nice_to_have_skills": [
+        "BBS",
+        "Tendering & Contracts",
+        "Billing & Reconciliation",
+        "AutoCAD",
+        "IS 1200"
+      ],
+      "project_keywords": [
+        "boq",
+        "quantity",
+        "estimation",
+        "cost",
+        "billing",
+        "tender",
+        "civil",
+        "rate analysis",
+        "excel",
+        "internship",
+        "training"
+      ],
+      "branches": [
+        "civil"
+      ],
+      "aliases": {
+        "boq": "BOQ Preparation",
+        "qs": "Quantity Takeoff",
+        "bbs": "BBS",
+        "excel": "MS Excel"
+      },
+      "license_requirements": [
+        {
+          "name": "RICS / IS 1200 Measurement Standards (optional)",
+          "required": false,
+          "note": "Verify current measurement rules & credential requirements with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Quantity Takeoff",
+          "topic": "IS 1200 measurement rules (earthwork to finishes)",
+          "milestone": "Calculate excavation, PCC & RCC volumes for 1 room plan."
+        },
+        {
+          "skill": "BOQ Preparation",
+          "topic": "Structuring BOQ items, units & specs",
+          "milestone": "Build a formatted 20-line civil BOQ in MS Excel."
+        },
+        {
+          "skill": "Rate Analysis",
+          "topic": "Material, labor, plant & overhead rate buildup",
+          "milestone": "Perform rate analysis for 1m³ of M20 concrete & brickwork."
+        },
+        {
+          "skill": "BBS",
+          "topic": "Steel takeoff & cutting-length sheets",
+          "milestone": "Complete a BBS sheet for 1 slab or column."
+        },
+        {
+          "skill": "Tendering & Contracts",
+          "topic": "Tender comparison, EMD, retention & variations",
+          "milestone": "Create a mock vendor bid comparison sheet."
+        },
+        {
+          "skill": "Billing & Reconciliation",
+          "topic": "RA bills, MB entries & material reconciliation",
+          "milestone": "Draft a sample contractor RA bill Excel template."
+        }
+      ]
+    },
+    {
+      "name": "IT Support",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Resolves hardware, OS, software, and network issues for employees and customers with clear documentation.",
+      "core_skills": [
+        "Operating Systems",
+        "Networking Basics",
+        "Hardware Troubleshooting",
+        "Ticketing / Helpdesk",
+        "Customer Communication",
+        "Software Installation"
+      ],
+      "nice_to_have_skills": [
+        "Active Directory",
+        "Remote Desktop",
+        "Backup & Security",
+        "Linux",
+        "SQL Basics"
+      ],
+      "project_keywords": [
+        "support",
+        "helpdesk",
+        "troubleshooting",
+        "hardware",
+        "network",
+        "windows",
+        "linux",
+        "it",
+        "internship",
+        "lab"
+      ],
+      "branches": [
+        "bca",
+        "b.sc computers",
+        "cse",
+        "it",
+        "diploma"
+      ],
+      "aliases": {
+        "windows": "Operating Systems",
+        "os": "Operating Systems",
+        "helpdesk": "Ticketing / Helpdesk",
+        "jira": "Ticketing / Helpdesk",
+        "ad": "Active Directory"
+      },
+      "license_requirements": [
+        {
+          "name": "CompTIA A+ / Google IT Support (optional)",
+          "required": false,
+          "note": "Verify current exam details with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Hardware Troubleshooting",
+          "topic": "BIOS, RAM, storage & boot issue triage",
+          "milestone": "Write a 1-page PC no-boot troubleshooting flowchart."
+        },
+        {
+          "skill": "Operating Systems",
+          "topic": "Windows/Linux admin, drivers & updates",
+          "milestone": "Document user creation, permissions & disk cleanup steps."
+        },
+        {
+          "skill": "Networking Basics",
+          "topic": "IP, DNS, Wi-Fi & ping/tracert diagnostics",
+          "milestone": "Solve 5 common 'no internet' triage scenarios."
+        },
+        {
+          "skill": "Ticketing / Helpdesk",
+          "topic": "SLAs, prioritization & escalation notes",
+          "milestone": "Write 5 clear, empathetic mock ticket resolutions."
+        },
+        {
+          "skill": "Backup & Security",
+          "topic": "Antivirus, MFA, phishing & backup hygiene",
+          "milestone": "Create a staff cybersecurity safety checklist."
+        },
+        {
+          "skill": "Customer Communication",
+          "topic": "Handling frustrated users calmly & clearly",
+          "milestone": "Practice 3 concise remote-support walkthrough scripts."
+        }
+      ]
+    },
+    {
+      "name": "Lab Analyst",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Performs chemical, biological, or analytical tests safely while maintaining accurate lab records.",
+      "core_skills": [
+        "GLP",
+        "Sample Preparation",
+        "Titration & Wet Chemistry",
+        "Spectrophotometry",
+        "Lab Safety",
+        "Lab Documentation"
+      ],
+      "nice_to_have_skills": [
+        "HPLC",
+        "Microbiology Basics",
+        "Calibration",
+        "MS Excel",
+        "pH / Conductivity Meters"
+      ],
+      "project_keywords": [
+        "lab",
+        "laboratory",
+        "titration",
+        "assay",
+        "sample",
+        "chemistry",
+        "microbiology",
+        "analysis",
+        "experiment",
+        "internship",
+        "project"
+      ],
+      "branches": [
+        "b.sc life sciences",
+        "chemistry",
+        "biotechnology",
+        "b.pharm",
+        "d.pharm"
+      ],
+      "aliases": {
+        "titration": "Titration & Wet Chemistry",
+        "uv": "Spectrophotometry",
+        "excel": "MS Excel",
+        "safety": "Lab Safety"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Lab Safety",
+          "topic": "MSDS/SDS reading, PPE & chemical disposal",
+          "milestone": "Summarize hazard labels for 10 common lab reagents."
+        },
+        {
+          "skill": "Sample Preparation",
+          "topic": "Dilutions, serial dilutions & standard solutions",
+          "milestone": "Solve 10 molarity, ppm & dilution calculation problems."
+        },
+        {
+          "skill": "Titration & Wet Chemistry",
+          "topic": "Acid-base, redox & complexometric titrations",
+          "milestone": "Document 1 complete titration SOP + calculation sheet."
+        },
+        {
+          "skill": "Spectrophotometry",
+          "topic": "pH meters, balances & UV-Vis calibration",
+          "milestone": "Plot a Beer-Lambert calibration curve in Excel."
+        },
+        {
+          "skill": "GLP",
+          "topic": "ALCOA+ lab notebook & audit-ready records",
+          "milestone": "Rewrite 1 lab experiment report following GLP format."
+        },
+        {
+          "skill": "HPLC",
+          "topic": "Intro to chromatography (TLC/HPLC) principles",
+          "milestone": "Explain mobile phase, stationary phase & Rf calculations."
+        }
+      ]
+    },
+    {
+      "name": "Clinical Data Coordinator",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Manages clinical study data quality, eCRF validation checks, query tracking, and compliance logs.",
+      "core_skills": [
+        "Clinical Data Management",
+        "MS Excel",
+        "ICH-GCP",
+        "Data Validation",
+        "Medical Terminology",
+        "Documentation"
+      ],
+      "nice_to_have_skills": [
+        "EDC Systems",
+        "SQL Basics",
+        "CDISC Basics",
+        "Attention to Detail",
+        "Query Resolution"
+      ],
+      "project_keywords": [
+        "clinical",
+        "data",
+        "excel",
+        "trial",
+        "gcp",
+        "research",
+        "lab",
+        "report",
+        "survey",
+        "internship",
+        "project"
+      ],
+      "branches": [
+        "b.sc life sciences",
+        "chemistry",
+        "b.pharm",
+        "pharm.d"
+      ],
+      "aliases": {
+        "cdm": "Clinical Data Management",
+        "excel": "MS Excel",
+        "gcp": "ICH-GCP",
+        "edc": "EDC Systems"
+      },
+      "license_requirements": [
+        {
+          "name": "ICH-GCP & NDCT Rules (India)",
+          "required": false,
+          "note": "Verify current clinical data compliance guidelines with the official body (CDSCO / ICH)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Clinical Data Management",
+          "topic": "CDM lifecycle (start-up, conduct, DB lock)",
+          "milestone": "Diagram the flow from CRF collection to database lock."
+        },
+        {
+          "skill": "ICH-GCP",
+          "topic": "Data privacy, GCP & audit trails",
+          "milestone": "Summarize ALCOA+ principles in clinical data entry."
+        },
+        {
+          "skill": "Data Validation",
+          "topic": "Edit checks, missing values & discrepancy rules",
+          "milestone": "Spot 10 data errors in a mock clinical Excel sheet."
+        },
+        {
+          "skill": "Query Resolution",
+          "topic": "Writing clear, non-leading data queries",
+          "milestone": "Draft 5 professional site queries for sample discrepancies."
+        },
+        {
+          "skill": "MS Excel",
+          "topic": "PivotTables, VLOOKUP/XLOOKUP & cleaning",
+          "milestone": "Build a clean study-status summary sheet in Excel."
+        },
+        {
+          "skill": "Medical Terminology",
+          "topic": "Common lab values, AE terms & CDISC overview",
+          "milestone": "Create a glossary of 30 clinical study terms."
+        }
+      ]
+    },
+    {
+      "name": "Accountant",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Maintains financial ledgers, reconciliations, GST/TDS records, invoices, and monthly closing statements.",
+      "core_skills": [
+        "Accounting Principles",
+        "Tally Prime",
+        "MS Excel",
+        "Bank Reconciliation",
+        "Journal Entries",
+        "Financial Statements"
+      ],
+      "nice_to_have_skills": [
+        "GST Filing",
+        "TDS",
+        "Accounts Payable / Receivable",
+        "SAP FICO Basics",
+        "Auditing"
+      ],
+      "project_keywords": [
+        "accounting",
+        "tally",
+        "gst",
+        "tds",
+        "ledger",
+        "balance sheet",
+        "invoice",
+        "audit",
+        "finance",
+        "internship",
+        "training"
+      ],
+      "branches": [
+        "b.com",
+        "commerce",
+        "finance",
+        "bba"
+      ],
+      "aliases": {
+        "tally": "Tally Prime",
+        "excel": "MS Excel",
+        "brs": "Bank Reconciliation",
+        "gst": "GST Filing",
+        "ap/ar": "Accounts Payable / Receivable",
+        "bookkeeping": "Journal Entries"
+      },
+      "license_requirements": [
+        {
+          "name": "CA / CMA / CS (optional professional tracks)",
+          "required": false,
+          "note": "Not mandatory for junior accounting roles — verify eligibility with the official body (ICAI / ICMAI / ICSI)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Journal Entries",
+          "topic": "Double-entry rules, ledgers & trial balance",
+          "milestone": "Pass 20 mixed business journal entries and balance a trial balance."
+        },
+        {
+          "skill": "Bank Reconciliation",
+          "topic": "BRS, AP/AR aging & voucher verification",
+          "milestone": "Reconcile a mock bank statement with 6 timing differences."
+        },
+        {
+          "skill": "Tally Prime",
+          "topic": "Company setup, vouchers & GST in Tally Prime",
+          "milestone": "Record 1 month of mock sales, purchase & payment vouchers."
+        },
+        {
+          "skill": "GST Filing",
+          "topic": "CGST/SGST/IGST, ITC & GSTR-1/3B overview",
+          "milestone": "Summarize monthly GST filing deadlines & reconciliation steps."
+        },
+        {
+          "skill": "Financial Statements",
+          "topic": "P&L, Balance Sheet & cash-flow basics",
+          "milestone": "Prepare a formatted P&L and Balance Sheet from trial balance."
+        },
+        {
+          "skill": "MS Excel",
+          "topic": "Excel formulas (SUMIFS, XLOOKUP, PivotTables)",
+          "milestone": "Build an automated monthly expense & invoice tracker."
+        }
+      ]
+    },
+    {
+      "name": "Tax Assistant",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Supports GST/TDS/income-tax return preparation, document verification, and statutory compliance tracking.",
+      "core_skills": [
+        "GST Compliance",
+        "Income Tax Basics",
+        "TDS Returns",
+        "MS Excel",
+        "Accounting Principles",
+        "Documentation"
+      ],
+      "nice_to_have_skills": [
+        "Tally Prime",
+        "GSTR-2B Reconciliation",
+        "ITR Filing",
+        "Audit Support",
+        "Tax Research"
+      ],
+      "project_keywords": [
+        "tax",
+        "gst",
+        "tds",
+        "itr",
+        "income tax",
+        "tally",
+        "audit",
+        "compliance",
+        "finance",
+        "internship",
+        "training"
+      ],
+      "branches": [
+        "b.com",
+        "commerce",
+        "finance"
+      ],
+      "aliases": {
+        "gst": "GST Compliance",
+        "tds": "TDS Returns",
+        "itr": "ITR Filing",
+        "tally": "Tally Prime",
+        "excel": "MS Excel"
+      },
+      "license_requirements": [
+        {
+          "name": "Income Tax & GST Portal Rules / CA-Tax Practitioner Path",
+          "required": false,
+          "note": "Tax slabs and filing deadlines change yearly — verify with the official body (Income Tax Dept / CBIC)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Income Tax Basics",
+          "topic": "Heads of income, deductions & old vs. new regime",
+          "milestone": "Compute sample taxable income for 3 salaried profiles."
+        },
+        {
+          "skill": "GST Compliance",
+          "topic": "GST registration, invoicing & input tax credit",
+          "milestone": "Draft a checklist for checking valid GST tax invoices."
+        },
+        {
+          "skill": "GSTR-2B Reconciliation",
+          "topic": "Matching purchase register vs. GSTR-2B",
+          "milestone": "Flag 5 sample ITC mismatches in Excel."
+        },
+        {
+          "skill": "TDS Returns",
+          "topic": "Common TDS sections (194C, 194J, 192) & deadlines",
+          "milestone": "Build a TDS quick-reference table with rates & due dates."
+        },
+        {
+          "skill": "Tally Prime",
+          "topic": "Exporting tax reports from Tally",
+          "milestone": "Reconcile mock sales ledger with GSTR-1 summary."
+        },
+        {
+          "skill": "Documentation",
+          "topic": "Client checklist & statutory due-date calendar",
+          "milestone": "Create an annual tax compliance calendar in Excel."
+        }
+      ]
+    },
+    {
+      "name": "Banking Associate",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Manages customer banking operations, KYC/AML compliance, account services, and retail credit support.",
+      "core_skills": [
+        "Banking Operations",
+        "KYC / AML",
+        "Customer Service",
+        "Financial Products",
+        "Sales & Cross-Selling",
+        "MS Excel"
+      ],
+      "nice_to_have_skills": [
+        "Credit Analysis",
+        "Digital Banking",
+        "Communication",
+        "Compliance",
+        "Accounting Basics"
+      ],
+      "project_keywords": [
+        "bank",
+        "banking",
+        "kyc",
+        "loan",
+        "finance",
+        "customer",
+        "sales",
+        "insurance",
+        "internship",
+        "training",
+        "commerce"
+      ],
+      "branches": [
+        "b.com",
+        "bba",
+        "commerce",
+        "finance",
+        "ba"
+      ],
+      "aliases": {
+        "kyc": "KYC / AML",
+        "aml": "KYC / AML",
+        "excel": "MS Excel",
+        "loans": "Financial Products"
+      },
+      "license_requirements": [
+        {
+          "name": "NISM / IIBF Certifications (optional/role-specific)",
+          "required": false,
+          "note": "Check required banking/mutual-fund exams — verify with the official body (IIBF / NISM / RBI)."
+        },
+        {
+          "name": "IBPS / SBI / RBI Exams (for public-sector banks)",
+          "required": false,
+          "note": "Verify eligibility and dates with the official body."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Banking Operations",
+          "topic": "Savings/current accounts, NEFT/RTGS/IMPS/UPI",
+          "milestone": "Create a comparison chart of Indian payment rails & limits."
+        },
+        {
+          "skill": "KYC / AML",
+          "topic": "Customer due diligence, KYC docs & AML flags",
+          "milestone": "List required KYC docs for individual vs. business accounts."
+        },
+        {
+          "skill": "Financial Products",
+          "topic": "FDs, retail loans, credit cards & insurance",
+          "milestone": "Build a simple EMI calculation sheet in Excel."
+        },
+        {
+          "skill": "Credit Analysis",
+          "topic": "CIBIL score, FOIR & loan eligibility checks",
+          "milestone": "Evaluate 2 mock retail-loan applicant profiles."
+        },
+        {
+          "skill": "Customer Service",
+          "topic": "Escalation handling & banking ethics",
+          "milestone": "Draft polite responses to 5 common branch service queries."
+        },
+        {
+          "skill": "Sales & Cross-Selling",
+          "topic": "Needs-based product recommendation",
+          "milestone": "Prepare a 1-minute ethical pitch for a savings/FD plan."
+        }
+      ]
+    },
+    {
+      "name": "Financial Analyst",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Analyzes financial statements, builds budgets and forecasts, and delivers clear business insights.",
+      "core_skills": [
+        "Financial Statement Analysis",
+        "MS Excel",
+        "Ratio Analysis",
+        "Budgeting & Forecasting",
+        "Accounting Principles",
+        "Financial Modeling"
+      ],
+      "nice_to_have_skills": [
+        "Power BI",
+        "Valuation Basics",
+        "Presentation Skills",
+        "SQL Basics",
+        "Macroeconomics"
+      ],
+      "project_keywords": [
+        "finance",
+        "financial",
+        "analysis",
+        "valuation",
+        "budget",
+        "forecast",
+        "ratio",
+        "excel",
+        "equity",
+        "internship",
+        "project"
+      ],
+      "branches": [
+        "b.com",
+        "bba",
+        "finance",
+        "commerce"
+      ],
+      "aliases": {
+        "excel": "MS Excel",
+        "ratios": "Ratio Analysis",
+        "modeling": "Financial Modeling",
+        "dcf": "Valuation Basics",
+        "powerbi": "Power BI"
+      },
+      "license_requirements": [
+        {
+          "name": "NISM Research Analyst / CFA Level I (optional)",
+          "required": false,
+          "note": "Relevant for equity/investment tracks — verify eligibility with the official body (NISM / CFA Institute)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "Financial Statement Analysis",
+          "topic": "Linking Income Statement, Balance Sheet & Cash Flow",
+          "milestone": "Summarize 3 years of financials for 1 public company."
+        },
+        {
+          "skill": "Ratio Analysis",
+          "topic": "Liquidity, profitability, leverage & ROE (DuPont)",
+          "milestone": "Calculate 12 key ratios comparing 2 peer companies."
+        },
+        {
+          "skill": "MS Excel",
+          "topic": "Advanced Excel (XLOOKUP, PivotTables, charts)",
+          "milestone": "Build a clean KPI dashboard with variance analysis."
+        },
+        {
+          "skill": "Budgeting & Forecasting",
+          "topic": "Variance (budget vs. actual) & rolling forecasts",
+          "milestone": "Create a 12-month cash-flow forecast model."
+        },
+        {
+          "skill": "Financial Modeling",
+          "topic": "3-statement model & sensitivity tables",
+          "milestone": "Add Best/Base/Worst revenue scenarios to your Excel sheet."
+        },
+        {
+          "skill": "Presentation Skills",
+          "topic": "Concise executive financial memo",
+          "milestone": "Write a 1-page investment/business insight summary."
+        }
+      ]
+    },
+    {
+      "name": "HR Executive",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Manages recruitment, onboarding, employee engagement, HR operations, and attendance/payroll coordination.",
+      "core_skills": [
+        "Recruitment & Sourcing",
+        "Interview Coordination",
+        "Onboarding",
+        "Communication",
+        "HR Operations",
+        "MS Excel"
+      ],
+      "nice_to_have_skills": [
+        "HRIS / ATS Tools",
+        "Labor Law Basics",
+        "Employee Engagement",
+        "Payroll Basics",
+        "Conflict Resolution"
+      ],
+      "project_keywords": [
+        "hr",
+        "recruitment",
+        "hiring",
+        "onboarding",
+        "event",
+        "coordinator",
+        "volunteer",
+        "team",
+        "internship",
+        "management"
+      ],
+      "branches": [
+        "bba",
+        "ba",
+        "b.com",
+        "management"
+      ],
+      "aliases": {
+        "hiring": "Recruitment & Sourcing",
+        "talent acquisition": "Recruitment & Sourcing",
+        "excel": "MS Excel",
+        "ats": "HRIS / ATS Tools"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Recruitment & Sourcing",
+          "topic": "JD drafting, Boolean search & screening",
+          "milestone": "Write 1 clear job description + screening rubric."
+        },
+        {
+          "skill": "Interview Coordination",
+          "topic": "Structured interviews & candidate experience",
+          "milestone": "Create a 5-question behavioral interview scorecard."
+        },
+        {
+          "skill": "Onboarding",
+          "topic": "Joining checklist, orientation & 30-60-90 plans",
+          "milestone": "Build a complete new-hire onboarding checklist."
+        },
+        {
+          "skill": "HR Operations",
+          "topic": "Attendance, leave policies & employee records",
+          "milestone": "Create an HR tracker sheet in Excel."
+        },
+        {
+          "skill": "Labor Law Basics",
+          "topic": "PF, ESI, gratuity & statutory HR compliance",
+          "milestone": "Summarize key employee statutory deductions in India."
+        },
+        {
+          "skill": "Employee Engagement",
+          "topic": "Feedback surveys & retention activities",
+          "milestone": "Design 1 simple pulse-survey template."
+        }
+      ]
+    },
+    {
+      "name": "Marketing Executive",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Plans campaigns, grows brand visibility across digital/offline channels, and tracks conversion metrics.",
+      "core_skills": [
+        "Digital Marketing",
+        "Social Media",
+        "Content Strategy",
+        "Market Research",
+        "Communication",
+        "Analytics Basics"
+      ],
+      "nice_to_have_skills": [
+        "SEO",
+        "Canva / Design",
+        "Email Marketing",
+        "Google Analytics",
+        "Paid Ads Basics"
+      ],
+      "project_keywords": [
+        "marketing",
+        "campaign",
+        "social media",
+        "instagram",
+        "brand",
+        "event",
+        "promotion",
+        "seo",
+        "canva",
+        "internship"
+      ],
+      "branches": [
+        "bba",
+        "ba",
+        "b.com"
+      ],
+      "aliases": {
+        "smm": "Social Media",
+        "seo": "SEO",
+        "ga4": "Google Analytics",
+        "canva": "Canva / Design"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Market Research",
+          "topic": "Target audience personas & competitor audits",
+          "milestone": "Create 2 customer personas for a campus/local brand."
+        },
+        {
+          "skill": "Content Strategy",
+          "topic": "Funnel messaging (awareness → conversion)",
+          "milestone": "Draft a 14-day content calendar with clear hooks & CTAs."
+        },
+        {
+          "skill": "Social Media",
+          "topic": "Platform formats, reels/carousels & engagement",
+          "milestone": "Design 3 cohesive promo visuals in Canva."
+        },
+        {
+          "skill": "SEO",
+          "topic": "Keyword research & on-page optimization",
+          "milestone": "Optimize 1 sample blog/landing page for a target keyword."
+        },
+        {
+          "skill": "Email Marketing",
+          "topic": "Email sequences & subject-line testing",
+          "milestone": "Write a 3-email welcome/launch sequence."
+        },
+        {
+          "skill": "Analytics Basics",
+          "topic": "CTR, CPC, CAC & campaign ROI tracking",
+          "milestone": "Build a mock campaign metrics dashboard in Excel."
+        }
+      ]
+    },
+    {
+      "name": "Sales Executive",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Prospects leads, runs consultative pitches, handles objections, and closes revenue targets consistently.",
+      "core_skills": [
+        "Lead Generation",
+        "Sales Pitching",
+        "Communication",
+        "Negotiation",
+        "CRM Management",
+        "Objection Handling"
+      ],
+      "nice_to_have_skills": [
+        "Pipeline Tracking",
+        "Cold Outreach",
+        "MS Excel",
+        "Market Knowledge",
+        "Customer Follow-up"
+      ],
+      "project_keywords": [
+        "sales",
+        "lead",
+        "sponsorship",
+        "fundraising",
+        "event",
+        "pitch",
+        "client",
+        "business",
+        "internship",
+        "marketing"
+      ],
+      "branches": [
+        "bba",
+        "b.com",
+        "ba"
+      ],
+      "aliases": {
+        "crm": "CRM Management",
+        "excel": "MS Excel",
+        "bd": "Lead Generation",
+        "business development": "Lead Generation"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Lead Generation",
+          "topic": "ICP definition & ethical prospecting lists",
+          "milestone": "Build a clean mock prospect list of 20 qualified leads."
+        },
+        {
+          "skill": "Cold Outreach",
+          "topic": "Concise email, call & LinkedIn openers",
+          "milestone": "Write 3 short personalized outreach templates."
+        },
+        {
+          "skill": "Sales Pitching",
+          "topic": "Discovery questions (SPIN) & value pitching",
+          "milestone": "Prepare a 2-minute product pitch highlighting ROI."
+        },
+        {
+          "skill": "Objection Handling",
+          "topic": "Handling price, timing & trust objections",
+          "milestone": "Script calm responses to 6 common buyer objections."
+        },
+        {
+          "skill": "Negotiation",
+          "topic": "Closing next steps & ethical negotiation",
+          "milestone": "Document a follow-up cadence from demo to close."
+        },
+        {
+          "skill": "CRM Management",
+          "topic": "Pipeline stages & conversion metrics",
+          "milestone": "Track a sample 15-deal sales funnel in Excel."
+        }
+      ]
+    },
+    {
+      "name": "Operations Executive",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Coordinates daily workflows, vendors, schedules, SOPs, and KPI tracking to keep business teams running smoothly.",
+      "core_skills": [
+        "Process Coordination",
+        "MS Excel",
+        "SOP Documentation",
+        "Vendor Management",
+        "Problem Solving",
+        "Reporting"
+      ],
+      "nice_to_have_skills": [
+        "Supply Chain Basics",
+        "Inventory Tracking",
+        "SLA Tracking",
+        "Google Sheets",
+        "Project Planning"
+      ],
+      "project_keywords": [
+        "operations",
+        "logistics",
+        "supply chain",
+        "event",
+        "volunteer",
+        "coordinator",
+        "management",
+        "vendor",
+        "excel",
+        "internship"
+      ],
+      "branches": [
+        "bba",
+        "b.com",
+        "mechanical",
+        "civil"
+      ],
+      "aliases": {
+        "excel": "MS Excel",
+        "sop": "SOP Documentation",
+        "ops": "Process Coordination"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Process Coordination",
+          "topic": "Workflow mapping & bottleneck identification",
+          "milestone": "Flowchart 1 campus/business workflow with handoffs."
+        },
+        {
+          "skill": "SOP Documentation",
+          "topic": "Writing concise step-by-step SOP checklists",
+          "milestone": "Draft 1 repeatable SOP for event or order fulfillment."
+        },
+        {
+          "skill": "Vendor Management",
+          "topic": "Vendor comparison, POs & SLAs",
+          "milestone": "Build a 3-vendor comparison & SLA tracking sheet."
+        },
+        {
+          "skill": "Inventory Tracking",
+          "topic": "Stock aging, reorder levels & shrinkage",
+          "milestone": "Create an Excel inventory alert tracker."
+        },
+        {
+          "skill": "MS Excel",
+          "topic": "Ops KPIs (TAT, SLA %, defect rate) in Excel",
+          "milestone": "Build a weekly operations tracker dashboard."
+        },
+        {
+          "skill": "Problem Solving",
+          "topic": "Escalation handling & root-cause summaries",
+          "milestone": "Write a concise 1-page incident post-mortem."
+        }
+      ]
+    },
+    {
+      "name": "Content Writer",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Researches, writes, and edits engaging blogs, web copy, and brand stories tailored to target audiences.",
+      "core_skills": [
+        "Copywriting",
+        "Research",
+        "Editing & Proofreading",
+        "SEO Writing",
+        "Grammar & Clarity",
+        "Storytelling"
+      ],
+      "nice_to_have_skills": [
+        "Content Strategy",
+        "WordPress",
+        "Social Media Copy",
+        "AI Prompting Ethics",
+        "Headline Writing"
+      ],
+      "project_keywords": [
+        "writing",
+        "blog",
+        "article",
+        "content",
+        "newsletter",
+        "copy",
+        "editorial",
+        "magazine",
+        "seo",
+        "internship"
+      ],
+      "branches": [
+        "ba",
+        "bba",
+        "b.sc",
+        "pharm.d"
+      ],
+      "aliases": {
+        "seo": "SEO Writing",
+        "blogging": "Copywriting",
+        "proofreading": "Editing & Proofreading"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Grammar & Clarity",
+          "topic": "Active voice, readability & crisp structure",
+          "milestone": "Edit 1 dense 500-word draft down to 300 punchy words."
+        },
+        {
+          "skill": "Research",
+          "topic": "Fact-checking & credible source synthesis",
+          "milestone": "Create a brief outline backed by 4 verified sources."
+        },
+        {
+          "skill": "SEO Writing",
+          "topic": "Search intent, headings, meta tags & keywords",
+          "milestone": "Write 1 SEO-structured 800-word blog article."
+        },
+        {
+          "skill": "Copywriting",
+          "topic": "Landing-page copy, CTAs & brand tone",
+          "milestone": "Write hero, benefits & CTA copy for a sample product."
+        },
+        {
+          "skill": "Social Media Copy",
+          "topic": "Repurposing long-form posts into threads/captions",
+          "milestone": "Turn 1 blog post into 3 LinkedIn/Instagram captions."
+        },
+        {
+          "skill": "Storytelling",
+          "topic": "Building a 3-piece live writing portfolio",
+          "milestone": "Publish 3 polished samples on Medium/Docs/Notion."
+        }
+      ]
+    },
+    {
+      "name": "Customer Success",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Guides customers from onboarding through adoption, resolves issues proactively, and drives renewals.",
+      "core_skills": [
+        "Customer Communication",
+        "Onboarding",
+        "Problem Solving",
+        "CRM Basics",
+        "Empathy & Conflict Resolution",
+        "Retention Tracking"
+      ],
+      "nice_to_have_skills": [
+        "SaaS / Product Knowledge",
+        "Presentation Skills",
+        "Feedback Analysis",
+        "MS Excel",
+        "Ticket Triage"
+      ],
+      "project_keywords": [
+        "customer",
+        "support",
+        "client",
+        "service",
+        "volunteer",
+        "coordinator",
+        "communication",
+        "event",
+        "internship"
+      ],
+      "branches": [
+        "ba",
+        "bba",
+        "b.com",
+        "bca"
+      ],
+      "aliases": {
+        "crm": "CRM Basics",
+        "csm": "Retention Tracking",
+        "excel": "MS Excel"
+      },
+      "license_requirements": [],
+      "default_topics": [
+        {
+          "skill": "Onboarding",
+          "topic": "Smooth customer onboarding & quick wins",
+          "milestone": "Create a 1-page Day-1 to Day-30 onboarding guide."
+        },
+        {
+          "skill": "Customer Communication",
+          "topic": "Clear written emails & active listening",
+          "milestone": "Draft 4 polished templates (welcome, check-in, delay, resolution)."
+        },
+        {
+          "skill": "Empathy & Conflict Resolution",
+          "topic": "De-escalating upset customers calmly",
+          "milestone": "Write responses to 3 tough customer escalation scenarios."
+        },
+        {
+          "skill": "Retention Tracking",
+          "topic": "CSAT, NPS, churn signals & renewals",
+          "milestone": "Build a mock customer health-score sheet in Excel."
+        },
+        {
+          "skill": "CRM Basics",
+          "topic": "Logging calls, action items & follow-ups",
+          "milestone": "Summarize 1 mock QBR (Quarterly Business Review) outline."
+        },
+        {
+          "skill": "Feedback Analysis",
+          "topic": "Turning user pain points into product notes",
+          "milestone": "Categorize 10 mock user comments into themes."
+        }
+      ]
+    },
+    {
+      "name": "Journalism",
+      "domain": "degree",
+      "requires_coding": false,
+      "description": "Reports accurate, ethical news stories through interviews, field research, fact-checking, and sharp writing.",
+      "core_skills": [
+        "News Writing",
+        "Fact-Checking",
+        "Interviewing",
+        "Media Ethics",
+        "Research",
+        "Editing"
+      ],
+      "nice_to_have_skills": [
+        "Mobile Reporting / Video",
+        "Social Media News",
+        "Data Journalism",
+        "SEO",
+        "Script Writing"
+      ],
+      "project_keywords": [
+        "journalism",
+        "news",
+        "report",
+        "newsletter",
+        "magazine",
+        "interview",
+        "media",
+        "video",
+        "article",
+        "internship"
+      ],
+      "branches": [
+        "ba",
+        "media",
+        "mass communication"
+      ],
+      "aliases": {
+        "reporting": "News Writing",
+        "fact check": "Fact-Checking",
+        "video": "Mobile Reporting / Video"
+      },
+      "license_requirements": [
+        {
+          "name": "Press Council / Media Ethics Guidelines",
+          "required": false,
+          "note": "Review ethical reporting norms — verify with the official body (Press Council of India)."
+        }
+      ],
+      "default_topics": [
+        {
+          "skill": "News Writing",
+          "topic": "Inverted pyramid, strong leads & 5W1H",
+          "milestone": "Write 2 crisp 250-word news reports using inverted pyramid."
+        },
+        {
+          "skill": "Interviewing",
+          "topic": "Preparing open-ended, fair interview questions",
+          "milestone": "Conduct and summarize 1 short mock campus interview."
+        },
+        {
+          "skill": "Fact-Checking",
+          "topic": "Verifying claims, sources & photos/dates",
+          "milestone": "Document verification steps for 3 trending news claims."
+        },
+        {
+          "skill": "Media Ethics",
+          "topic": "Libel, attribution, privacy & balance",
+          "milestone": "Audit 1 sample article for fairness and attribution."
+        },
+        {
+          "skill": "Mobile Reporting / Video",
+          "topic": "60-second vertical explainer scripting",
+          "milestone": "Draft 1 clean 60-second video news script."
+        },
+        {
+          "skill": "Editing",
+          "topic": "Building a clip/portfolio page",
+          "milestone": "Compile 3 edited clips/articles into a shareable portfolio."
+        }
+      ]
+    }
+  ]
+}

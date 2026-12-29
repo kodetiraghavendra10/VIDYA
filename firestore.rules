@@ -1,0 +1,167 @@
+rules_version = '2';
+
+// ===============================================================
+// VidyaGuide Cloud Firestore Security Rules (Server-Only Access)
+// ===============================================================
+//
+// Architecture:
+//   All Cloud Firestore reads and writes in VidyaGuide are performed
+//   exclusively by the trusted Python FastAPI backend using the
+//   Google Cloud Firestore / Firebase Admin Server SDK.
+//
+//   Because server SDKs authenticate via IAM / service-account
+//   credentials, they bypass Firestore Security Rules safely.
+//   Direct browser, mobile, or REST client SDK access is neither
+//   used nor permitted anywhere in this application.
+//
+//   Therefore, every collection (including nested subcollections)
+//   and the root default catch-all explicitly deny all client reads
+//   and writes (`allow read, write: if false;`).
+//
+// IMPORTANT:
+//   If direct client-side Firestore SDK access is ever introduced
+//   in the future, replace only the specific collection rules you
+//   need with Firebase Auth checks, strict ownership/RBAC guards,
+//   schema/type/size validators (on both create and update), and
+//   PII separation. Never relax rules for `users`, `user_sessions`,
+//   `quiz_attempts` answer keys, or `_counters`.
+//
+// ===============================================================
+// Assumed Data Model (Derived from frontend/backend/app/models.py)
+// ===============================================================
+//
+// Collection: users
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - name: string (required, max 120 chars, PII)
+//   - email: string (required, unique, max 255 chars, PII)
+//   - password_hash: string (required, max 255 chars, sensitive secret)
+//   - created_at: timestamp (required, immutable)
+//
+// Collection: user_sessions
+// Document ID: opaque session bearer token (string, max 128 chars)
+// Fields:
+//   - token: string (required, immutable, sensitive bearer token)
+//   - user_id: int (required, immutable, refs users.id)
+//   - created_at: timestamp (required, immutable)
+//   - expires_at: timestamp (required)
+//
+// Collection: students
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - user_id: int | null (optional, refs users.id)
+//   - name: string (required, max 120 chars, PII)
+//   - stream: string (optional, default "", max 60 chars)
+//   - course: string (optional, default "", max 120 chars)
+//   - branch: string (required, max 120 chars)
+//   - year: string (required, max 60 chars)
+//   - target_role: string (required, max 120 chars)
+//
+// Collection: resumes
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - student_id: int (required, immutable, refs students.id)
+//   - extracted_json: string (required, parsed resume JSON, may contain PII)
+//   - score: int (required)
+//
+// Collection: roadmaps
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - student_id: int (required, immutable, refs students.id)
+//   - week: int (required)
+//   - topic: string (required, max 255 chars)
+//   - status: string (required, default "todo", max 20 chars)
+//   - milestone: string (optional, default "")
+//   - resources_json: string (optional, default "[]")
+//
+// Collection: quiz_attempts
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - student_id: int (required, immutable, refs students.id)
+//   - target_role: string (required, max 120 chars)
+//   - questions_json: string (required, includes correct answers)
+//   - answers_json: string (optional, default "[]")
+//   - score: int (required)
+//   - total: int (required)
+//   - weak_skills_json: string (optional, default "[]")
+//   - created_at: timestamp (required, immutable)
+//
+// Collection: chat_messages
+// Document ID: server-assigned integer ID (stringified)
+// Fields:
+//   - id: int (required, immutable)
+//   - student_id: int (required, immutable, refs students.id)
+//   - role: string (required, "user" | "assistant", max 20 chars)
+//   - content: string (required, mentor chat history)
+//   - created_at: timestamp (required, immutable)
+//
+// Collection: _counters
+// Document ID: collection name (string)
+// Fields:
+//   - Server-side auto-increment ID counter state (internal backend use)
+//
+// ===============================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // User accounts: contains PII and password_hash.
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /users/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Active session bearer tokens: credential-equivalent secrets.
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /user_sessions/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Student profiles (stream, course, branch, year, target_role, name PII).
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /students/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Parsed resume extracted JSON and scores (may contain PII).
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /resumes/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Week-by-week learning plans and milestone progress.
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /roadmaps/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Quiz attempts, scores, and question payloads containing correct answers.
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /quiz_attempts/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Mentor chat message history (private student conversations).
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /chat_messages/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Internal server-side auto-increment ID counters.
+    // Accessed exclusively by the FastAPI backend via Admin SDK (bypasses rules).
+    match /_counters/{document=**} {
+      allow read, write: if false;
+    }
+
+    // Default deny: block direct client access to every other path and subcollection.
+    // All legitimate access is mediated server-side by the FastAPI backend via Admin SDK.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
