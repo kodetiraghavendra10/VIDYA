@@ -29,6 +29,7 @@ app = FastAPI(
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins_list,
+    allow_origin_regex=r"^https://([a-z0-9-]+--)?funny-axolotl-e3bcd4\.netlify\.app$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -44,14 +45,29 @@ app.include_router(chat.router)
 app.include_router(interview.router)
 
 
+@app.get("/", tags=["system"])
+def root_status() -> dict:
+    return {
+        "status": "ok",
+        "service": "VidyaGuide API",
+        "health": "/api/health",
+        "docs": "/docs",
+    }
+
+
 @app.get("/api/health", tags=["system"])
 def health_check() -> dict:
+    creds_path = settings.resolved_credentials_path
+    firestore_creds_ok = bool(settings.firebase_service_account_json.strip()) or bool(
+        creds_path and creds_path.exists()
+    )
     return {
         "status": "ok",
         "service": "VidyaGuide API",
         "database": "Cloud Firestore",
         "firebase_project_id": settings.firebase_project_id,
         "firestore_database_id": settings.firestore_database_id,
+        "firestore_credentials_configured": firestore_creds_ok,
         "gemini_model": settings.gemini_model,
         "gemini_key_configured": bool(settings.gemini_api_key.strip()),
     }

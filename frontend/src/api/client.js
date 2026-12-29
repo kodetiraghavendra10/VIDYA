@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").trim().replace(/\/+$/, "");
 export const AUTH_TOKEN_KEY = "vg_auth_token";
 
 export function getStoredToken() {
@@ -32,6 +32,23 @@ function getBackendUnreachableMessage() {
     return "The backend API is not connected on this live site yet. Deploy the FastAPI backend (Render/Railway/Cloud Run), set VITE_API_BASE_URL in Netlify Environment Variables, and redeploy.";
   }
   return "Cannot reach the VidyaGuide backend API on http://127.0.0.1:8000. Please start the backend (run `npm run dev` or `npm run backend` from the project root).";
+}
+
+function formatApiErrorDetail(detail, fallback) {
+  if (!detail) return fallback;
+  if (typeof detail === "string") return detail;
+  if (Array.isArray(detail)) {
+    const parts = detail
+      .map((item) => {
+        if (typeof item === "string") return item;
+        if (item && typeof item === "object") return item.msg || item.message || "";
+        return "";
+      })
+      .filter(Boolean);
+    if (parts.length > 0) return parts.join(" ");
+  }
+  if (typeof detail === "object" && detail.message) return String(detail.message);
+  return fallback;
 }
 
 async function request(path, options = {}) {
@@ -70,9 +87,11 @@ async function request(path, options = {}) {
   }
 
   if (!res.ok) {
-    let message =
-      (data && (data.detail || data.message)) ||
-      `Request failed with status ${res.status}`;
+    const fallback = `Request failed with status ${res.status}`;
+    let message = formatApiErrorDetail(
+      data && (data.detail ?? data.message),
+      fallback
+    );
     if (!text && [500, 502, 503, 504].includes(res.status) && path.startsWith("/api/")) {
       message = getBackendUnreachableMessage();
     }

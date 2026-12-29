@@ -86,3 +86,37 @@ def test_register_login_me_scoping_and_logout():
         assert client.get("/api/auth/me", headers={"Authorization": f"Bearer {tok1}"}).status_code == 401
     finally:
         app.dependency_overrides.clear()
+
+
+def test_root_health_cors_and_password_validation():
+    client = _make_client()
+    try:
+        root = client.get("/")
+        assert root.status_code == 200
+        assert root.json()["status"] == "ok"
+
+        health = client.get("/api/health")
+        assert health.status_code == 200
+        assert "firestore_credentials_configured" in health.json()
+
+        preflight = client.options(
+            "/api/auth/login",
+            headers={
+                "Origin": "https://funny-axolotl-e3bcd4.netlify.app",
+                "Access-Control-Request-Method": "POST",
+                "Access-Control-Request-Headers": "Content-Type,Authorization",
+            },
+        )
+        assert preflight.status_code == 200
+        assert (
+            preflight.headers.get("access-control-allow-origin")
+            == "https://funny-axolotl-e3bcd4.netlify.app"
+        )
+
+        short_pw = client.post(
+            "/api/auth/register",
+            json={"name": "Test User", "email": "short@example.edu", "password": "123"},
+        )
+        assert short_pw.status_code == 422
+    finally:
+        app.dependency_overrides.clear()
