@@ -78,10 +78,32 @@ def root_status() -> dict:
 
 @app.get("/api/health", tags=["system"])
 def health_check() -> dict:
+    from app.firestore_db import _parse_service_account_json
+
     creds_path = settings.resolved_credentials_path
-    firestore_creds_ok = bool(settings.firebase_service_account_json.strip()) or bool(
-        creds_path and creds_path.exists()
-    )
+    raw_sa = settings.firebase_service_account_json.strip()
+    firestore_creds_ok = bool(raw_sa) or bool(creds_path and creds_path.exists())
+    sa_project_id = None
+    sa_email_domain = None
+    sa_source = "none"
+    if raw_sa:
+        sa_source = "env_json"
+        try:
+            info = _parse_service_account_json(raw_sa)
+            sa_project_id = info.get("project_id")
+            email = str(info.get("client_email") or "")
+            sa_email_domain = email.split("@")[-1] if "@" in email else None
+        except Exception:
+            sa_source = "env_json_invalid"
+    elif creds_path and creds_path.exists():
+        sa_source = "file"
+        try:
+            info = _parse_service_account_json(creds_path.read_text(encoding="utf-8"))
+            sa_project_id = info.get("project_id")
+            email = str(info.get("client_email") or "")
+            sa_email_domain = email.split("@")[-1] if "@" in email else None
+        except Exception:
+            sa_source = "file_invalid"
     return {
         "status": "ok",
         "service": "VidyaGuide API",
@@ -89,6 +111,9 @@ def health_check() -> dict:
         "firebase_project_id": settings.firebase_project_id,
         "firestore_database_id": settings.firestore_database_id,
         "firestore_credentials_configured": firestore_creds_ok,
+        "sa_source": sa_source,
+        "sa_project_id": sa_project_id,
+        "sa_email_domain": sa_email_domain,
         "gemini_model": settings.gemini_model,
         "gemini_key_configured": bool(settings.gemini_api_key.strip()),
     }
