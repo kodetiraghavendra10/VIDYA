@@ -115,6 +115,16 @@ async def analyze_resume(
 
     # Create or update student record in Cloud Firestore
     student = store.get_student(student_id) if student_id else None
+    if (
+        student is not None
+        and current_user is not None
+        and student.user_id is not None
+        and student.user_id != current_user.id
+    ):
+        raise HTTPException(
+            status_code=403,
+            detail="You do not have permission to update another user's profile.",
+        )
     if student is None:
         student = store.create_student(
             user_id=current_user.id if current_user else None,

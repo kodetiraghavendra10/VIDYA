@@ -596,7 +596,7 @@ export function LandingPage({ onAuthenticated }) {
           {/* 6. Final Call to Action */}
           <section
             id="cta"
-            className="scroll-mt-20 border-t border-brass/30 bg-navy text-paper dark:bg-[#090F1C]"
+            className="scroll-mt-20 border-t border-brass/30 bg-navy text-paper dark:bg-[#190F0A]"
           >
             <div className="mx-auto max-w-4xl px-6 py-20 text-center sm:py-24 lg:px-10">
               <motion.div
@@ -640,7 +640,7 @@ export function LandingPage({ onAuthenticated }) {
         </main>
 
         {/* Footer */}
-        <footer className="border-t border-paper/10 bg-navy text-paper/75 dark:bg-[#090F1C]">
+        <footer className="border-t border-paper/10 bg-navy text-paper/75 dark:bg-[#190F0A]">
           <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-6 px-6 py-10 sm:flex-row lg:px-10">
             <BrandLogo inverse />
             <div className="flex flex-wrap items-center justify-center gap-6 text-xs font-medium uppercase tracking-[0.14em]">

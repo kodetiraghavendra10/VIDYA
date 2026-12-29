@@ -135,7 +135,7 @@ export function RoadmapPage({ student, onNavigate }) {
           </h2>
           <p className="mx-auto mt-1 max-w-md text-sm text-navy/60">
             Click Generate Plan to create tailored weekly topics, concrete
-            deliverable milestones, and free learning resources saved to SQLite.
+            deliverable milestones, and free learning resources saved to Cloud Firestore.
           </p>
         </div>
       ) : (
