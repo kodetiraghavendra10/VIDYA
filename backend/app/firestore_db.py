@@ -572,8 +572,17 @@ def init_firestore_store() -> FirestoreStore:
     from google.oauth2 import service_account
 
     settings = get_settings()
+    raw_sa_json = settings.firebase_service_account_json.strip()
     creds_path = settings.resolved_credentials_path
-    if creds_path is not None:
+    if raw_sa_json:
+        import json
+
+        info = json.loads(raw_sa_json)
+        credentials = service_account.Credentials.from_service_account_info(
+            info,
+            scopes=[FIRESTORE_SCOPE],
+        )
+    elif creds_path is not None:
         if not creds_path.exists():
             raise RuntimeError(
                 f"GOOGLE_APPLICATION_CREDENTIALS file not found: {creds_path}"

@@ -18,6 +18,7 @@ class Settings(BaseSettings):
     firebase_project_id: str = "vidyaguide-sht-2026"
     firestore_database_id: str = "vidyaguide-db"
     google_application_credentials: str = ""
+    firebase_service_account_json: str = ""
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
     max_upload_mb: int = 5
 
