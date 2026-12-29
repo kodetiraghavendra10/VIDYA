@@ -561,6 +561,19 @@ class InMemoryStore:
 _cached_store: FirestoreStore | None = None
 
 
+def _normalize_pem_key(pk: str) -> str:
+    """Restore valid PEM line breaks if newlines were escaped or flattened to spaces."""
+    key = pk.replace("\\r\\n", "\n").replace("\\n", "\n").replace("\r\n", "\n").strip()
+    begin = "-----BEGIN PRIVATE KEY-----"
+    end = "-----END PRIVATE KEY-----"
+    if begin in key and end in key:
+        body = key.split(begin, 1)[1].split(end, 1)[0]
+        compact = "".join(body.split())
+        lines = [compact[i : i + 64] for i in range(0, len(compact), 64)]
+        return f"{begin}\n" + "\n".join(lines) + f"\n{end}\n"
+    return key
+
+
 def _parse_service_account_json(raw: str) -> dict[str, Any]:
     """Parse FIREBASE_SERVICE_ACCOUNT_JSON robustly without logging any secret data."""
     import json
@@ -585,8 +598,8 @@ def _parse_service_account_json(raw: str) -> dict[str, Any]:
                     parsed = json.loads(parsed, strict=False)
                 if isinstance(parsed, dict):
                     pk = parsed.get("private_key")
-                    if isinstance(pk, str) and "\\n" in pk:
-                        parsed["private_key"] = pk.replace("\\n", "\n")
+                    if isinstance(pk, str):
+                        parsed["private_key"] = _normalize_pem_key(pk)
                     return parsed
             except Exception as exc:
                 last_err = exc
